@@ -1,41 +1,369 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mission 1 - Les routes de l'exception</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mission 1 - Les Routes de l'Exception</title>
+
+<style>
+:root {
+  --bleu: #102b50;
+  --or: #dca629;
+  --creme: #fff8e9;
+  --texte: #28364a;
+  --blanc: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--creme);
+  color: var(--texte);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+.banniere {
+  display: block;
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+}
+
+header {
+  background: var(--bleu);
+  color: white;
+  text-align: center;
+  padding: 18px;
+  border-bottom: 5px solid var(--or);
+}
+
+header p {
+  margin: 0;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+main {
+  max-width: 950px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  color: var(--bleu);
+  font-size: clamp(28px, 5vw, 42px);
+  line-height: 1.2;
+}
+
+h2 {
+  color: var(--bleu);
+  border-bottom: 2px solid var(--or);
+  padding-bottom: 8px;
+}
+
+h3 {
+  color: var(--bleu);
+}
+
+.intro {
+  font-size: 18px;
+}
+
+.adresse {
+  background: var(--bleu);
+  color: white;
+  padding: 18px 24px;
+  border-radius: 12px;
+  margin: 25px 0;
+}
+
+.adresse strong {
+  color: var(--or);
+}
+
+.carte {
+  background: var(--blanc);
+  border: 1px solid #e8dfce;
+  border-radius: 14px;
+  padding: 25px;
+  margin: 25px 0;
+  box-shadow: 0 4px 12px rgba(16,43,80,0.06);
+}
+
+.numero {
+  color: #9a6b00;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 18px;
+  color: var(--bleu);
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #b9c1cb;
+  border-radius: 7px;
+  font: inherit;
+  background: white;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+button, .lien {
+  display: inline-block;
+  background: var(--bleu);
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin: 8px 5px 8px 0;
+}
+
+button:hover, .lien:hover {
+  background: #244b7b;
+}
+
+.bouton-or {
+  background: #9a6b00;
+}
+
+.note {
+  background: #fff3d3;
+  border-left: 5px solid var(--or);
+  padding: 15px;
+  border-radius: 7px;
+  margin: 20px 0;
+}
+
+footer {
+  background: var(--bleu);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  main {
+    margin: 20px auto;
+    padding: 0 14px;
+  }
+
+  .carte {
+    padding: 18px;
+  }
+}
+</style>
 </head>
+
 <body>
 
-  <h1>Les routes de l'exception</h1>
-  <h2>Mission 1 : Bienvenue dans notre agence de voyages !</h2>
+<img src="banniere.png"
+     alt="Les Routes de l'Exception, agence de voyages"
+     class="banniere">
 
-  <p>
-    Bienvenue dans votre nouvelle agence de voyages !
-    Votre première mission consiste à découvrir l'entreprise,
-    son activité et son environnement commercial.
-  </p>
+<header>
+  <p>AGENCE DE VOYAGES • BAC PRO MCV OPTION B</p>
+</header>
 
-  <h3>Votre objectif</h3>
-  <p>
-    Réaliser une mini-étude de marché afin de mieux comprendre
-    le secteur du tourisme et l'environnement de votre agence.
-  </p>
+<main>
 
-  <h3>Votre travail</h3>
-  <ol>
-    <li>Présenter l'entreprise et son activité.</li>
-    <li>Identifier ses produits et ses services.</li>
-    <li>Rechercher des informations sur sa clientèle.</li>
-    <li>Identifier ses principaux concurrents.</li>
-    <li>Présenter les tendances du marché du tourisme.</li>
-  </ol>
+<div class="numero">Mission 01 • Découverte</div>
 
-  <h3>Votre production</h3>
-  <p>
-    Vous réaliserez une fiche de présentation de l'entreprise
-    et une mini-étude de marché.
-  </p>
+<h1>Bienvenue chez Les Routes de l'Exception !</h1>
+
+<p class="intro">
+Félicitations ! Vous venez de rejoindre notre agence de voyages.
+Avant de partir à la rencontre de nos futurs clients, vous devez
+découvrir notre entreprise et comprendre son environnement commercial.
+</p>
+
+<div class="adresse">
+  <strong>Notre agence</strong><br>
+  Les Routes de l'Exception<br>
+  12 bis rue des Dominicains<br>
+  54000 Nancy<br>
+  <em>Adresse fictive utilisée dans le cadre du scénario pédagogique.</em>
+</div>
+
+<form id="mission">
+
+<section class="carte">
+<h2>Étape 1 – Découvrir notre entreprise</h2>
+
+<p>
+Pour commencer, recherchez des informations sur notre agence
+et présentez son activité.
+</p>
+
+<label for="activite">1. Quelle est l'activité principale de l'agence ?</label>
+<textarea id="activite" placeholder="Rédigez votre réponse..."></textarea>
+
+<label for="produits">2. Quels produits et services une agence de voyages peut-elle proposer ?</label>
+<textarea id="produits" placeholder="Présentez plusieurs exemples..."></textarea>
+
+<label for="clientele">3. À quels types de clients l'agence peut-elle s'adresser ?</label>
+<textarea id="clientele" placeholder="Familles, couples, groupes... Expliquez vos choix."></textarea>
+</section>
+
+<section class="carte">
+<h2>Étape 2 – Étudier notre marché</h2>
+
+<p>
+Une agence doit connaître son environnement pour adapter son offre
+et attirer sa clientèle.
+</p>
+
+<label for="concurrents">4. Identifiez trois concurrents de notre agence.</label>
+<textarea id="concurrents" placeholder="Indiquez leur nom, leur adresse et leur activité."></textarea>
+
+<label for="tendances">5. Quelles sont les tendances actuelles du marché du tourisme ?</label>
+<textarea id="tendances" placeholder="Recherchez des informations et expliquez ce que vous avez trouvé."></textarea>
+
+<label for="sources">6. Indiquez les sources utilisées pour vos recherches.</label>
+<textarea id="sources" placeholder="Sites Internet, articles, documents..."></textarea>
+</section>
+
+<section class="carte">
+<h2>Étape 3 – Déterminer notre zone de chalandise</h2>
+
+<p>
+La zone de chalandise correspond à la zone géographique d'où provient
+ou peut provenir la clientèle d'une entreprise.
+</p>
+
+<div class="note">
+<strong>Votre travail :</strong><br>
+Vous allez réaliser une zone de chalandise autour de notre agence,
+située au 12 bis rue des Dominicains à Nancy.
+</div>
+
+<h3>Réaliser votre carte</h3>
+
+<ol>
+<li>Ouvrez l'outil de création de zone de chalandise.</li>
+<li>Saisissez l'adresse de notre agence.</li>
+<li>Choisissez une méthode de délimitation adaptée.</li>
+<li>Identifiez les zones primaire, secondaire et tertiaire.</li>
+<li>Observez les communes et les quartiers concernés.</li>
+<li>Enregistrez votre carte pour l'intégrer à votre travail.</li>
+</ol>
+
+<a class="lien"
+   href="https://www.creer-zone-de-chalandise.fr/creer-sa-zone-de-chalandise"
+   target="_blank"
+   rel="noopener">
+  Réaliser ma zone de chalandise
+</a>
+
+<label for="methode">7. Quelle méthode avez-vous utilisée pour délimiter les zones ?</label>
+<textarea id="methode" placeholder="Distance, temps de trajet... Expliquez votre choix."></textarea>
+
+<label for="zoneprimaire">8. Décrivez la zone primaire.</label>
+<textarea id="zoneprimaire" placeholder="Localisation, communes, caractéristiques..."></textarea>
+
+<label for="zonesecondaire">9. Décrivez la zone secondaire.</label>
+<textarea id="zonesecondaire" placeholder="Localisation, communes, caractéristiques..."></textarea>
+
+<label for="zonetertiaire">10. Décrivez la zone tertiaire.</label>
+<textarea id="zonetertiaire" placeholder="Localisation, communes, caractéristiques..."></textarea>
+
+<label for="analysezone">11. Que pouvez-vous conclure sur la clientèle potentielle de notre agence ?</label>
+<textarea id="analysezone" placeholder="Analysez les résultats de votre carte."></textarea>
+
+<label for="carte">12. Indiquez le nom du fichier de votre carte de zone de chalandise.</label>
+<input id="carte" type="text" placeholder="Exemple : zone-chalandise-nom.png">
+</section>
+
+<section class="carte">
+<h2>Étape 4 – Faire le bilan</h2>
+
+<label for="bilan">13. Selon vous, quels sont les atouts et les contraintes de l'emplacement de notre agence ?</label>
+<textarea id="bilan" placeholder="Rédigez votre analyse."></textarea>
+
+<label for="synthese">14. Rédigez une courte synthèse de votre étude de marché.</label>
+<textarea id="synthese" placeholder="Présentez les informations essentielles et votre conclusion."></textarea>
+</section>
+
+</form>
+
+<section class="carte">
+<h2>Votre travail est terminé ?</h2>
+
+<p>
+Relisez vos réponses, vérifiez que vous avez bien indiqué vos sources
+et enregistré votre carte de zone de chalandise.
+</p>
+
+<button type="button" onclick="telecharger()">
+Télécharger mes réponses
+</button>
+
+<button type="button" class="bouton-or" onclick="window.print()">
+Imprimer / Enregistrer en PDF
+</button>
+
+<p id="message" aria-live="polite"></p>
+
+<div class="note">
+<strong>À déposer :</strong><br>
+Votre fiche complétée et votre carte de zone de chalandise
+sur l'espace Tribu indiqué par votre professeur.
+</div>
+</section>
+
+</main>
+
+<footer>
+Les Routes de l'Exception • Votre aventure professionnelle commence ici
+</footer>
+
+<script>
+function telecharger() {
+  const champs = document.querySelectorAll("#mission input, #mission textarea, #mission select");
+  let contenu = "LES ROUTES DE L'EXCEPTION\nMISSION 1 – DECOUVERTE\n\n";
+
+  champs.forEach(champ => {
+    const label = document.querySelector('label[for="' + champ.id + '"]');
+    const titre = label ? label.innerText : champ.id;
+    contenu += titre + "\n";
+    contenu += (champ.value.trim() || "Non renseigné") + "\n\n";
+  });
+
+  const fichier = new Blob([contenu], {type: "text/plain;charset=utf-8"});
+  const url = URL.createObjectURL(fichier);
+  const lien = document.createElement("a");
+
+  lien.href = url;
+  lien.download = "mission-01-reponses.txt";
+  lien.click();
+
+  URL.revokeObjectURL(url);
+
+  document.getElementById("message").textContent =
+    "Votre fichier de réponses a été téléchargé. Pensez à le déposer sur Tribu.";
+}
+</script>
 
 </body>
 </html>
