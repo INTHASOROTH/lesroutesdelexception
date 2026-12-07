@@ -1,133 +1,442 @@
 
-# 🎁 Mission 6 – Organiser un jeu-concours
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-## 🎯 Votre mission
+<title>Mission 6 - Organiser un jeu-concours</title>
 
-Vous souhaitez faire connaître votre agence de voyages et attirer de nouveaux clients.
+<style>
+:root {
+  --bleu: #102b50;
+  --or: #dca629;
+  --creme: #fff8e9;
+  --texte: #28364a;
+  --blanc: #ffffff;
+}
 
-Pour cela, vous allez organiser un jeu-concours qui donnera envie aux internautes de découvrir votre agence et ses offres.
+* {
+  box-sizing: border-box;
+}
 
-Votre objectif : **faire participer les internautes, gagner en visibilité et donner envie de réserver un voyage.**
+body {
+  margin: 0;
+  background: var(--creme);
+  color: var(--texte);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
 
----
+.banniere {
+  display: block;
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+}
 
-## 🧠 Étape 1 – Imaginer votre jeu-concours
+header {
+  background: var(--bleu);
+  color: white;
+  text-align: center;
+  padding: 18px;
+  border-bottom: 5px solid var(--or);
+}
 
-Avant de créer votre jeu-concours, réfléchissez à ce qui pourrait donner envie aux internautes de participer.
+header p {
+  margin: 0;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
 
-Vous pouvez vous inspirer de jeux-concours organisés par des agences de voyages, des compagnies aériennes ou des sites touristiques.
+main {
+  max-width: 950px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
 
-Quelques exemples :
-- Gagner un bon de réduction sur un prochain voyage.
-- Gagner un week-end pour deux personnes.
-- Gagner une activité touristique : visite guidée, excursion, entrée dans un parc…
-- Gagner un cadeau en lien avec une destination : guide de voyage, sac de voyage, accessoire…
+h1 {
+  color: var(--bleu);
+  font-size: clamp(28px, 5vw, 42px);
+  line-height: 1.2;
+}
 
-**À vous de jouer !**
+h2 {
+  color: var(--bleu);
+  border-bottom: 2px solid var(--or);
+  padding-bottom: 8px;
+}
 
-**Quel est le nom de votre jeu-concours ?**
+h3 {
+  color: var(--bleu);
+}
 
-Réponse :
+.intro {
+  font-size: 18px;
+}
 
-**Quel est le cadeau à gagner ?**
+.adresse {
+  background: var(--bleu);
+  color: white;
+  padding: 18px 24px;
+  border-radius: 12px;
+  margin: 25px 0;
+}
 
-Réponse :
+.adresse strong {
+  color: var(--or);
+}
 
-**Pourquoi ce cadeau pourrait-il donner envie aux internautes de participer ?**
+.carte {
+  background: var(--blanc);
+  border: 1px solid #e8dfce;
+  border-radius: 14px;
+  padding: 25px;
+  margin: 25px 0;
+  box-shadow: 0 4px 12px rgba(16,43,80,0.06);
+}
 
-Réponse :
+.numero {
+  color: #9a6b00;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
 
----
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 18px;
+  color: var(--bleu);
+}
 
-## ✏️ Étape 2 – Définir les règles du jeu
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #b9c1cb;
+  border-radius: 7px;
+  font: inherit;
+  background: white;
+}
 
-Un jeu-concours doit être simple à comprendre et à réaliser.
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
 
-Complétez les informations suivantes.
+button, .lien {
+  display: inline-block;
+  background: var(--bleu);
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin: 8px 5px 8px 0;
+}
 
-**Qui peut participer ?**
+button:hover, .lien:hover {
+  background: #244b7b;
+}
 
-Réponse :
+.bouton-or {
+  background: #9a6b00;
+}
 
-**Comment participer au jeu-concours ?**
+.note {
+  background: #fff3d3;
+  border-left: 5px solid var(--or);
+  padding: 15px;
+  border-radius: 7px;
+  margin: 20px 0;
+}
 
-Exemples : aimer une publication, suivre le compte de l'agence, répondre à une question, remplir un formulaire…
+footer {
+  background: var(--bleu);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+}
 
-Réponse :
+@media (max-width: 600px) {
+  main {
+    margin: 20px auto;
+    padding: 0 14px;
+  }
 
-**Quelle est la date de début du jeu-concours ?**
+  .carte {
+    padding: 18px;
+  }
+}
+</style>
+</head>
 
-Réponse :
+<body>
 
-**Quelle est la date de fin du jeu-concours ?**
+<img src="banniere.png"
+     alt="Les Routes de l'Exception, agence de voyages"
+     class="banniere">
 
-Réponse :
+<header>
+  <p>AGENCE DE VOYAGES • BAC PRO MCV OPTION B</p>
+</header>
 
-**Comment le gagnant sera-t-il désigné ?**
+<main>
 
-Exemples : tirage au sort, bonne réponse à une question…
+<div class="numero">Mission 06 • Communication commerciale</div>
 
-Réponse :
+<h1>Organiser un jeu-concours !</h1>
 
-**Comment le gagnant sera-t-il informé ?**
+<p class="intro">
+Notre agence souhaite attirer de nouveaux clients et faire connaître
+ses offres de voyages.
 
-Réponse :
+Pour cela, nous allons organiser un jeu-concours afin de donner envie
+aux internautes de découvrir notre agence et ses destinations.
 
----
+Votre objectif : imaginer un jeu-concours attractif, définir ses règles
+et préparer sa communication.
+</p>
 
-## 📢 Étape 3 – Préparer la communication
+<div class="adresse">
+  <strong>Votre entreprise</strong><br>
+  Les Routes de l'Exception<br>
+  Agence de voyages à Nancy<br>
+  <em>Scénario pédagogique fictif.</em>
+</div>
 
-Pour faire connaître votre jeu-concours, vous devez créer une publication attractive.
+<form id="mission">
 
-Vous pouvez utiliser :
-- Canva : https://www.canva.com/
-- Zeoob : https://www.zehoob.fr/
+<section class="carte">
+<h2>Étape 1 – Imaginer un jeu-concours attractif</h2>
 
-Votre publication devra comporter :
+<p>
+Un jeu-concours permet de faire connaître une entreprise, d'attirer
+de nouveaux clients et de développer sa visibilité.
 
-- Le nom de votre agence.
-- Le nom du jeu-concours.
-- Le cadeau à gagner.
-- Les conditions de participation.
-- La date limite de participation.
-- Une phrase qui donne envie de participer.
-- Un visuel attractif en lien avec le voyage.
+Vous pouvez vous inspirer de jeux-concours organisés par des agences
+de voyages, des compagnies aériennes ou des sites touristiques.
+</p>
 
-**Quelle phrase allez-vous utiliser pour attirer les internautes ?**
+<div class="note">
+<strong>Quelques idées de cadeaux :</strong>
+<ul>
+<li>Un bon de réduction sur un prochain voyage.</li>
+<li>Un week-end pour deux personnes.</li>
+<li>Une excursion ou une activité touristique.</li>
+<li>Un accessoire de voyage.</li>
+</ul>
+Vous pouvez également imaginer votre propre cadeau.
+</div>
 
-Réponse :
+<label for="nomjeu">1. Quel sera le nom de votre jeu-concours ?</label>
+<input id="nomjeu" type="text" placeholder="Exemple : Envolez-vous vers votre prochaine aventure !">
 
----
+<label for="cadeau">2. Quel cadeau souhaitez-vous faire gagner ?</label>
+<textarea id="cadeau" placeholder="Présentez votre cadeau et sa valeur estimée."></textarea>
 
-## 💻 Étape 4 – Réaliser votre publication
+<label for="motivation">3. Pourquoi ce cadeau pourrait-il donner envie aux internautes de participer ?</label>
+<textarea id="motivation" placeholder="Expliquez votre choix."></textarea>
 
-Créez votre publication sur Canva ou Zeoob.
+<label for="objectif">4. Quel est l'objectif principal de votre jeu-concours ?</label>
+<select id="objectif">
+<option value="">Choisissez une réponse</option>
+<option>Faire connaître notre agence</option>
+<option>Attirer de nouveaux clients</option>
+<option>Développer notre communauté sur les réseaux sociaux</option>
+<option>Faire connaître une destination</option>
+<option>Promouvoir une offre de voyage</option>
+<option>Autre objectif</option>
+</select>
 
-Votre publication doit être claire, attractive et donner envie de participer.
+<label for="autreobjectif">Si vous avez choisi « Autre objectif », précisez :</label>
+<input id="autreobjectif" type="text" placeholder="Votre réponse...">
 
-**Ajoutez ici le lien de votre publication ou de votre création :**
+</section>
 
-Réponse :
+<section class="carte">
+<h2>Étape 2 – Définir les règles du jeu</h2>
 
----
+<p>
+Pour que votre jeu-concours soit compréhensible et attractif,
+vous devez définir des règles simples et précises.
+</p>
 
-## ✅ Étape 5 – Vérifier votre travail
+<label for="participants">5. Qui pourra participer à votre jeu-concours ?</label>
+<textarea id="participants" placeholder="Exemple : les personnes majeures résidant en France..."></textarea>
 
-Avant de publier votre jeu-concours, vérifiez que :
+<label for="participation">6. Comment les internautes pourront-ils participer ?</label>
+<textarea id="participation" placeholder="Exemple : suivre le compte de l'agence, aimer la publication, répondre à une question..."></textarea>
 
-- [ ] Le cadeau est clairement présenté.
-- [ ] Les conditions de participation sont faciles à comprendre.
-- [ ] Les dates sont indiquées.
-- [ ] Le mode de désignation du gagnant est précisé.
-- [ ] La publication est attractive et sans faute d'orthographe.
-- [ ] Les informations sont cohérentes avec l'image de votre agence.
+<label for="debut">7. Quelle sera la date de début du jeu-concours ?</label>
+<input id="debut" type="date">
 
----
+<label for="fin">8. Quelle sera la date de fin du jeu-concours ?</label>
+<input id="fin" type="date">
 
-## 📌 Pour aller plus loin
+<label for="designation">9. Comment le gagnant sera-t-il désigné ?</label>
+<select id="designation">
+<option value="">Choisissez une méthode</option>
+<option>Par tirage au sort</option>
+<option>Par une question avec une bonne réponse</option>
+<option>Par un concours de créativité</option>
+<option>Autre méthode</option>
+</select>
 
-Votre jeu-concours pourrait-il être publié sur le site Internet de votre agence ou sur ses réseaux sociaux ?
+<label for="regles">10. Quelles autres règles souhaitez-vous préciser ?</label>
+<textarea id="regles" placeholder="Exemple : une seule participation par personne, conditions pour recevoir le cadeau..."></textarea>
 
-Expliquez comment vous pourriez le faire connaître.
+<label for="annonce">11. Comment le gagnant sera-t-il informé ?</label>
+<textarea id="annonce" placeholder="Exemple : par message privé sur les réseaux sociaux..."></textarea>
 
-Réponse :
+</section>
+
+<section class="carte">
+<h2>Étape 3 – Préparer la communication</h2>
+
+<p>
+Vous devez maintenant préparer une publication pour faire connaître
+votre jeu-concours.
+
+Votre publication doit donner envie aux internautes de participer
+et mettre en valeur votre agence.
+</p>
+
+<div class="note">
+<strong>Votre publication doit comporter :</strong>
+<ul>
+<li>Le nom de votre agence.</li>
+<li>Le nom du jeu-concours.</li>
+<li>Le cadeau à gagner.</li>
+<li>Les conditions de participation.</li>
+<li>La date limite de participation.</li>
+<li>Une phrase attractive.</li>
+<li>Un visuel en lien avec le voyage.</li>
+</ul>
+</div>
+
+<h3>Créer votre publication</h3>
+
+<p>
+Vous pouvez utiliser Canva ou Zeoob pour réaliser votre visuel.
+</p>
+
+<a class="lien"
+   href="https://www.canva.com/"
+   target="_blank"
+   rel="noopener">
+  Ouvrir Canva
+</a>
+
+<a class="lien"
+   href="https://www.zehoob.fr/"
+   target="_blank"
+   rel="noopener">
+  Ouvrir Zeoob
+</a>
+
+<label for="accroche">12. Quelle phrase allez-vous utiliser pour attirer les internautes ?</label>
+<textarea id="accroche" placeholder="Exemple : Tentez votre chance et envolez-vous vers votre prochaine destination de rêve !"></textarea>
+
+<label for="support">13. Sur quel support souhaitez-vous diffuser votre jeu-concours ?</label>
+<select id="support">
+<option value="">Choisissez un support</option>
+<option>Instagram</option>
+<option>Facebook</option>
+<option>Site Internet de l'agence</option>
+<option>Newsletter</option>
+<option>Plusieurs supports</option>
+<option>Autre support</option>
+</select>
+
+<label for="publication">14. Ajoutez le lien de votre publication ou de votre création.</label>
+<input id="publication" type="url" placeholder="Collez ici le lien de votre création Canva ou Zeoob.">
+
+<label for="fichier">15. Si vous avez enregistré votre création, indiquez le nom du fichier.</label>
+<input id="fichier" type="text" placeholder="Exemple : jeu-concours-nom.png">
+
+</section>
+
+<section class="carte">
+<h2>Étape 4 – Vérifier votre jeu-concours</h2>
+
+<p>
+Avant de présenter votre travail, vérifiez que votre jeu-concours
+est clair, attractif et cohérent avec l'image de notre agence.
+</p>
+
+<label for="verif">16. Quelles informations avez-vous vérifiées avant de présenter votre jeu-concours ?</label>
+<textarea id="verif" placeholder="Expliquez les vérifications réalisées."></textarea>
+
+<label for="bilan">17. Selon vous, comment ce jeu-concours peut-il aider notre agence à attirer de nouveaux clients ?</label>
+<textarea id="bilan" placeholder="Rédigez votre analyse."></textarea>
+
+</section>
+
+</form>
+
+<section class="carte">
+<h2>Votre travail est terminé ?</h2>
+
+<p>
+Relisez vos réponses, vérifiez les règles du jeu et assurez-vous
+que votre publication est attractive.
+</p>
+
+<button type="button" onclick="telecharger()">
+Télécharger mes réponses
+</button>
+
+<button type="button" class="bouton-or" onclick="window.print()">
+Imprimer / Enregistrer en PDF
+</button>
+
+<p id="message" aria-live="polite"></p>
+
+<div class="note">
+<strong>À déposer :</strong><br>
+Votre fiche complétée et votre publication de jeu-concours
+sur l'espace Tribu indiqué par votre professeur.
+</div>
+</section>
+
+</main>
+
+<footer>
+Les Routes de l'Exception • Votre aventure professionnelle commence ici
+</footer>
+
+<script>
+function telecharger() {
+  const champs = document.querySelectorAll("#mission input, #mission textarea, #mission select");
+  let contenu = "LES ROUTES DE L'EXCEPTION\nMISSION 6 – ORGANISER UN JEU-CONCOURS\n\n";
+
+  champs.forEach(champ => {
+    const label = document.querySelector('label[for="' + champ.id + '"]');
+    const titre = label ? label.innerText : champ.id;
+    contenu += titre + "\n";
+    contenu += (champ.value.trim() || "Non renseigné") + "\n\n";
+  });
+
+  const fichier = new Blob([contenu], {type: "text/plain;charset=utf-8"});
+  const url = URL.createObjectURL(fichier);
+  const lien = document.createElement("a");
+
+  lien.href = url;
+  lien.download = "mission-06-reponses.txt";
+  lien.click();
+
+  URL.revokeObjectURL(url);
+
+  document.getElementById("message").textContent =
+    "Votre fichier de réponses a été téléchargé. Pensez à le déposer sur Tribu.";
+}
+</script>
+
+</body>
+</html>
