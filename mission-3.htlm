@@ -1,0 +1,372 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mission 3 - Créer une offre qui fait rêver</title>
+
+<style>
+:root {
+    --bleu: #173c67;
+    --turquoise: #3ba6a0;
+    --corail: #e99b79;
+    --fond: #f4f7fa;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--fond);
+    color: #263648;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+header {
+    background: var(--bleu);
+    color: white;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 10px 0;
+    font-size: 30px;
+}
+
+header p {
+    margin: 0;
+}
+
+.badge {
+    display: inline-block;
+    background: var(--corail);
+    color: white;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #0000000a;
+}
+
+h2 {
+    color: var(--bleu);
+    border-bottom: 3px solid var(--turquoise);
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: var(--bleu);
+}
+
+.exemples {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+}
+
+.exemple {
+    background: #edf7f6;
+    border-left: 5px solid var(--turquoise);
+    padding: 15px;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 18px;
+    color: var(--bleu);
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #cbd5df;
+    border-radius: 8px;
+    font: inherit;
+    background: #fff;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.conseil {
+    background: #fff4ed;
+    border-left: 5px solid var(--corail);
+    padding: 15px;
+    border-radius: 8px;
+}
+
+button {
+    background: var(--bleu);
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 20px 10px 0 0;
+}
+
+button:hover {
+    background: var(--turquoise);
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    section, header {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    button, footer {
+        display: none;
+    }
+
+    input, textarea, select {
+        border: 1px solid #999;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+    <span class="badge">MISSION 3</span>
+    <h1>✈️ Créer une offre qui fait rêver</h1>
+    <p>Agence de voyages TUI — Service commercial</p>
+</header>
+
+<section>
+    <h2>🎯 Votre mission</h2>
+    <p>
+        Vous travaillez au sein de l'agence de voyages TUI.
+        Votre objectif est de créer une offre commerciale attractive
+        qui donnera envie aux clients de réserver leurs prochaines vacances.
+    </p>
+
+    <p>
+        Pour trouver des idées, vous pouvez vous inspirer des offres
+        proposées par les agences concurrentes ou des promotions
+        qui ont déjà existé.
+    </p>
+
+    <div class="conseil">
+        <strong>Où chercher ?</strong>
+        <ul>
+            <li>Sur le site Internet de TUI.</li>
+            <li>Sur les sites d'agences de voyages concurrentes.</li>
+            <li>Dans les publicités et les offres promotionnelles.</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>💡 Des exemples pour vous inspirer</h2>
+
+    <div class="exemples">
+        <div class="exemple">
+            <strong>Offre famille</strong>
+            <p>50 % de réduction sur le séjour des enfants.</p>
+        </div>
+
+        <div class="exemple">
+            <strong>Offre duo</strong>
+            <p>Le deuxième voyageur à -50 %.</p>
+        </div>
+
+        <div class="exemple">
+            <strong>Offre spéciale enfants</strong>
+            <p>Un enfant gratuit pour deux adultes payants.</p>
+        </div>
+
+        <div class="exemple">
+            <strong>Offre durée</strong>
+            <p>7 nuits au prix de 5 nuits.</p>
+        </div>
+
+        <div class="exemple">
+            <strong>Offre privilège</strong>
+            <p>Une excursion offerte pour toute réservation.</p>
+        </div>
+
+        <div class="exemple">
+            <strong>Offre promotionnelle</strong>
+            <p>200 € de réduction par personne sur une sélection de séjours.</p>
+        </div>
+    </div>
+
+    <p><em>Ces exemples sont fictifs ou inspirés de promotions
+    qui peuvent exister dans le secteur du tourisme.</em></p>
+</section>
+
+<section>
+    <h2>1. Trouver l'inspiration</h2>
+
+    <label for="inspiration">
+        Quelle offre avez-vous repérée ? Où l'avez-vous trouvée ?
+    </label>
+    <textarea id="inspiration"
+    placeholder="Décrivez une offre qui vous a donné une idée..."></textarea>
+
+    <label for="source">
+        Site Internet ou source consultée
+    </label>
+    <input id="source" type="text"
+    placeholder="Indiquez le nom du site ou son adresse">
+</section>
+
+<section>
+    <h2>2. Imaginer votre offre commerciale</h2>
+
+    <label for="nom">
+        Nom de votre offre
+    </label>
+    <input id="nom" type="text"
+    placeholder="Exemple : Noël au soleil">
+
+    <label for="destination">
+        Destination ou type de séjour concerné
+    </label>
+    <input id="destination" type="text"
+    placeholder="Exemple : séjour en famille en Espagne">
+
+    <label for="avantage">
+        Quel avantage proposez-vous aux clients ?
+    </label>
+    <textarea id="avantage"
+    placeholder="Exemple : 50 % de réduction sur le séjour des enfants..."></textarea>
+
+    <label for="conditions">
+        Quelles sont les conditions de votre offre ?
+    </label>
+    <textarea id="conditions"
+    placeholder="Période de réservation, dates de départ, nombre de voyageurs..."></textarea>
+
+    <label for="justification">
+        Pourquoi votre offre donnerait-elle envie aux clients de réserver ?
+    </label>
+    <textarea id="justification"
+    placeholder="Expliquez ce qui rend votre offre intéressante."></textarea>
+</section>
+
+<section>
+    <h2>3. Rédiger votre texte commercial</h2>
+
+    <p>
+        Rédigez un texte court et attractif pour présenter votre offre
+        aux clients. Mettez en avant les avantages et donnez envie de voyager.
+    </p>
+
+    <label for="texte">
+        Votre texte commercial
+    </label>
+    <textarea id="texte" style="min-height:180px"
+    placeholder="Imaginez que vous présentez votre offre sur le site Internet de TUI..."></textarea>
+</section>
+
+<section>
+    <h2>4. Publier votre offre sur le site Internet</h2>
+
+    <p>
+        Vous pouvez mettre votre offre en valeur sur le site Internet
+        de TUI, accessible depuis Odoo.
+    </p>
+
+    <p>
+        Pour cela, vous pouvez créer un produit correspondant à votre offre
+        et le publier sur le site, si cette fonctionnalité est disponible.
+    </p>
+
+    <label for="produit">
+        Quel produit allez-vous créer dans Odoo ?
+    </label>
+    <input id="produit" type="text"
+    placeholder="Exemple : Séjour spécial famille">
+
+    <label for="prix">
+        Quel prix fictif allez-vous proposer ?
+    </label>
+    <input id="prix" type="text"
+    placeholder="Indiquez un prix et sa devise">
+
+    <label for="visuel">
+        Quelle image pourrait illustrer votre offre ?
+    </label>
+    <textarea id="visuel"
+    placeholder="Décrivez l'image que vous souhaitez utiliser."></textarea>
+
+    <div class="conseil">
+        <strong>Attention :</strong> les prix et les réductions
+        que vous imaginez sont fictifs. Vous ne devez pas modifier
+        les prix réels des produits de l'agence.
+    </div>
+</section>
+
+<section>
+    <h2>✅ Votre travail est terminé ?</h2>
+
+    <p>Vérifiez que vous avez :</p>
+
+    <ul>
+        <li>Imaginé une offre attractive.</li>
+        <li>Défini les avantages et les conditions.</li>
+        <li>Rédigé un texte commercial.</li>
+        <li>Préparé la présentation de votre offre sur le site Internet.</li>
+    </ul>
+
+    <button onclick="window.print()">🖨️ Imprimer ma mission</button>
+    <button onclick="effacer()">Effacer mes réponses</button>
+</section>
+
+<footer>
+    Agence de voyages TUI — Mission commerciale
+</footer>
+
+</div>
+
+<script>
+function effacer() {
+    if (confirm("Voulez-vous vraiment effacer toutes vos réponses ?")) {
+        document.querySelectorAll("input, textarea").forEach(champ => {
+            champ.value = "";
+        });
+    }
+}
+</script>
+
+</body>
+</html>
