@@ -1,0 +1,453 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mission 7 - Trouver de nouveaux partenaires</title>
+
+<style>
+:root {
+  --bleu: #102b50;
+  --or: #dca629;
+  --creme: #fff8e9;
+  --texte: #28364a;
+  --blanc: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--creme);
+  color: var(--texte);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+.banniere {
+  display: block;
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+}
+
+header {
+  background: var(--bleu);
+  color: white;
+  text-align: center;
+  padding: 18px;
+  border-bottom: 5px solid var(--or);
+}
+
+header p {
+  margin: 0;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+main {
+  max-width: 950px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  color: var(--bleu);
+  font-size: clamp(28px, 5vw, 42px);
+  line-height: 1.2;
+}
+
+h2 {
+  color: var(--bleu);
+  border-bottom: 2px solid var(--or);
+  padding-bottom: 8px;
+}
+
+h3 {
+  color: var(--bleu);
+}
+
+.intro {
+  font-size: 18px;
+}
+
+.adresse {
+  background: var(--bleu);
+  color: white;
+  padding: 18px 24px;
+  border-radius: 12px;
+  margin: 25px 0;
+}
+
+.adresse strong {
+  color: var(--or);
+}
+
+.carte {
+  background: var(--blanc);
+  border: 1px solid #e8dfce;
+  border-radius: 14px;
+  padding: 25px;
+  margin: 25px 0;
+  box-shadow: 0 4px 12px rgba(16,43,80,0.06);
+}
+
+.numero {
+  color: #9a6b00;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 18px;
+  color: var(--bleu);
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #b9c1cb;
+  border-radius: 7px;
+  font: inherit;
+  background: white;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+button, .lien {
+  display: inline-block;
+  background: var(--bleu);
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  margin: 8px 5px 8px 0;
+}
+
+button:hover, .lien:hover {
+  background: #244b7b;
+}
+
+.bouton-or {
+  background: #9a6b00;
+}
+
+.note {
+  background: #fff3d3;
+  border-left: 5px solid var(--or);
+  padding: 15px;
+  border-radius: 7px;
+  margin: 20px 0;
+}
+
+footer {
+  background: var(--bleu);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  main {
+    margin: 20px auto;
+    padding: 0 14px;
+  }
+
+  .carte {
+    padding: 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<img src="banniere.png"
+     alt="Les Routes de l'Exception, agence de voyages"
+     class="banniere">
+
+<header>
+  <p>AGENCE DE VOYAGES • BAC PRO MCV OPTION B</p>
+</header>
+
+<main>
+
+<div class="numero">Mission 07 • Développement commercial</div>
+
+<h1>Trouver de nouveaux partenaires !</h1>
+
+<p class="intro">
+Notre agence souhaite développer son activité et proposer
+des voyages toujours plus originaux et attractifs.
+
+Pour cela, nous devons rechercher de nouveaux partenaires
+professionnels qui pourraient enrichir nos offres et nous
+permettre de nous démarquer de la concurrence.
+
+Votre objectif : identifier des partenaires potentiels,
+sélectionner les plus intéressants et préparer une prise
+de contact commerciale.
+</p>
+
+<div class="adresse">
+  <strong>Votre entreprise</strong><br>
+  Les Routes de l'Exception<br>
+  Agence de voyages à Nancy<br>
+  <em>Scénario pédagogique fictif.</em>
+</div>
+
+<form id="mission">
+
+<section class="carte">
+<h2>Étape 1 – Rechercher de nouveaux partenaires</h2>
+
+<p>
+Un partenariat commercial permet à deux entreprises de
+collaborer pour développer leur activité.
+
+Notre agence peut notamment travailler avec des professionnels
+du tourisme afin de proposer des prestations complémentaires
+à ses clients.
+</p>
+
+<div class="note">
+<strong>Quelques exemples de partenaires :</strong>
+<ul>
+<li>Hôtels, chambres d'hôtes et hébergements insolites.</li>
+<li>Restaurants et producteurs locaux.</li>
+<li>Guides touristiques et offices de tourisme.</li>
+<li>Parcs de loisirs et activités touristiques.</li>
+<li>Compagnies de transport et autocaristes.</li>
+<li>Prestataires proposant des activités originales.</li>
+</ul>
+Vous pouvez également rechercher d'autres types de partenaires.
+</div>
+
+<p>
+Pour trouver des informations, consultez les sites Internet
+officiels des entreprises, leurs pages de présentation et
+leurs offres professionnelles.
+</p>
+
+<label for="recherche">1. Quels mots-clés avez-vous utilisés pour effectuer vos recherches ?</label>
+<textarea id="recherche" placeholder="Exemple : hôtel insolite Alsace, activité touristique Lorraine..."></textarea>
+
+<label for="nom1">2. Nom du premier partenaire potentiel :</label>
+<input id="nom1" type="text" placeholder="Nom de l'entreprise">
+
+<label for="type1">3. Quel est son domaine d'activité ?</label>
+<select id="type1">
+<option value="">Choisissez une catégorie</option>
+<option>Hébergement</option>
+<option>Restauration</option>
+<option>Transport</option>
+<option>Activité touristique</option>
+<option>Culture et patrimoine</option>
+<option>Autre</option>
+</select>
+
+<label for="site1">4. Quel est le site Internet de cette entreprise ?</label>
+<input id="site1" type="url" placeholder="https://">
+
+<label for="prestation1">5. Quels produits ou services propose-t-elle ?</label>
+<textarea id="prestation1" placeholder="Présentez les prestations proposées."></textarea>
+
+<label for="nom2">6. Nom d'un deuxième partenaire potentiel :</label>
+<input id="nom2" type="text" placeholder="Nom de l'entreprise">
+
+<label for="type2">7. Quel est son domaine d'activité ?</label>
+<select id="type2">
+<option value="">Choisissez une catégorie</option>
+<option>Hébergement</option>
+<option>Restauration</option>
+<option>Transport</option>
+<option>Activité touristique</option>
+<option>Culture et patrimoine</option>
+<option>Autre</option>
+</select>
+
+<label for="site2">8. Quel est le site Internet de cette entreprise ?</label>
+<input id="site2" type="url" placeholder="https://">
+
+<label for="prestation2">9. Quels produits ou services propose-t-elle ?</label>
+<textarea id="prestation2" placeholder="Présentez les prestations proposées."></textarea>
+
+</section>
+
+<section class="carte">
+<h2>Étape 2 – Sélectionner le meilleur partenaire</h2>
+
+<p>
+Vous avez identifié deux partenaires potentiels.
+Vous devez maintenant comparer leurs prestations et
+déterminer lequel serait le plus intéressant pour notre agence.
+</p>
+
+<label for="comparaison">10. Quels sont les points communs et les différences entre ces deux entreprises ?</label>
+<textarea id="comparaison" placeholder="Comparez leurs prestations, leur localisation, leur clientèle et leurs atouts."></textarea>
+
+<label for="choix">11. Quel partenaire choisissez-vous de retenir ?</label>
+<input id="choix" type="text" placeholder="Nom du partenaire retenu">
+
+<label for="justification">12. Pourquoi avez-vous choisi ce partenaire plutôt que l'autre ?</label>
+<textarea id="justification" placeholder="Justifiez votre choix à l'aide des informations recueillies."></textarea>
+
+<label for="clients">13. À quels clients de notre agence ce partenaire pourrait-il s'adresser ?</label>
+<textarea id="clients" placeholder="Exemple : familles, couples, groupes, amateurs de nature..."></textarea>
+
+<label for="offre">14. Quelle nouvelle offre de voyage pourriez-vous créer avec ce partenaire ?</label>
+<textarea id="offre" placeholder="Imaginez un séjour ou une excursion associant nos prestations à celles du partenaire."></textarea>
+
+</section>
+
+<section class="carte">
+<h2>Étape 3 – Préparer une prise de contact commerciale</h2>
+
+<p>
+Vous avez sélectionné un partenaire potentiel.
+Vous devez maintenant préparer une première prise de contact
+afin de lui présenter notre agence et de lui proposer
+une collaboration.
+</p>
+
+<div class="note">
+<strong>Une prise de contact commerciale doit :</strong>
+<ul>
+<li>Présenter notre agence et son activité.</li>
+<li>Expliquer pourquoi nous souhaitons collaborer.</li>
+<li>Mettre en avant les avantages d'un partenariat.</li>
+<li>Proposer une prochaine étape : échange, rendez-vous...</li>
+</ul>
+</div>
+
+<label for="objectif">15. Quel est l'objectif de votre prise de contact ?</label>
+<textarea id="objectif" placeholder="Exemple : obtenir des informations sur les prestations, proposer une collaboration..."></textarea>
+
+<label for="avantages">16. Quels avantages notre agence pourrait-elle apporter à ce partenaire ?</label>
+<textarea id="avantages" placeholder="Exemple : lui faire connaître notre clientèle, lui apporter de nouveaux clients..."></textarea>
+
+<label for="arguments">17. Quels arguments allez-vous utiliser pour le convaincre de collaborer avec notre agence ?</label>
+<textarea id="arguments" placeholder="Présentez au moins deux arguments."></textarea>
+
+<label for="moyen">18. Quel moyen de communication allez-vous utiliser pour le contacter ?</label>
+<select id="moyen">
+<option value="">Choisissez un moyen</option>
+<option>Courriel professionnel</option>
+<option>Téléphone</option>
+<option>Réseaux sociaux professionnels</option>
+<option>Autre moyen</option>
+</select>
+
+<label for="contact">19. Rédigez votre première prise de contact commerciale.</label>
+<textarea id="contact" placeholder="Présentez notre agence, expliquez votre demande et proposez une collaboration."></textarea>
+
+</section>
+
+<section class="carte">
+<h2>Étape 4 – Présenter votre proposition</h2>
+
+<p>
+Vous devez maintenant présenter votre travail au responsable
+de l'agence afin de lui expliquer l'intérêt de ce nouveau
+partenariat.
+</p>
+
+<label for="presentation">20. Résumez votre proposition de partenariat en quelques phrases.</label>
+<textarea id="presentation" placeholder="Présentez le partenaire, ses prestations et l'intérêt de la collaboration."></textarea>
+
+<label for="bilan">21. Selon vous, comment ce partenariat pourrait-il contribuer au développement de notre agence ?</label>
+<textarea id="bilan" placeholder="Expliquez les bénéfices attendus pour l'agence et ses clients."></textarea>
+
+</section>
+
+</form>
+
+<section class="carte">
+<h2>Votre travail est terminé ?</h2>
+
+<p>
+Relisez vos réponses et vérifiez que les informations
+concernant les partenaires proviennent bien de leurs
+sites Internet ou de sources fiables.
+</p>
+
+<button type="button" onclick="telecharger()">
+Télécharger mes réponses
+</button>
+
+<button type="button" class="bouton-or" onclick="window.print()">
+Imprimer / Enregistrer en PDF
+</button>
+
+<p id="message" aria-live="polite"></p>
+
+<div class="note">
+<strong>À déposer :</strong><br>
+Votre fiche complétée et votre proposition de partenariat
+sur l'espace Tribu indiqué par votre professeur.
+</div>
+</section>
+
+</main>
+
+<footer>
+Les Routes de l'Exception • Votre aventure professionnelle commence ici
+</footer>
+
+<script>
+function telecharger() {
+  const champs = document.querySelectorAll(
+    "#mission input, #mission textarea, #mission select"
+  );
+
+  let contenu = "LES ROUTES DE L'EXCEPTION\n";
+  contenu += "MISSION 7 – TROUVER DE NOUVEAUX PARTENAIRES\n\n";
+
+  champs.forEach(champ => {
+    const label = document.querySelector(
+      'label[for="' + champ.id + '"]'
+    );
+
+    const titre = label ? label.innerText : champ.id;
+
+    contenu += titre + "\n";
+    contenu += (champ.value.trim() || "Non renseigné") + "\n\n";
+  });
+
+  const fichier = new Blob(
+    [contenu],
+    {type: "text/plain;charset=utf-8"}
+  );
+
+  const url = URL.createObjectURL(fichier);
+  const lien = document.createElement("a");
+
+  lien.href = url;
+  lien.download = "mission-07-reponses.txt";
+  lien.click();
+
+  URL.revokeObjectURL(url);
+
+  document.getElementById("message").textContent =
+    "Votre fichier de réponses a été téléchargé. Pensez à le déposer sur Tribu.";
+}
+</script>
+
+</body>
+</html>
