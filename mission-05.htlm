@@ -1,0 +1,199 @@
+
+# ✉️ MISSION 5 — Envoyer notre première newsletter
+
+## 🎯 Votre mission
+
+Vous travaillez au service Communication de notre agence de voyages.
+
+Votre objectif est de faire connaître notre agence, de donner envie aux clients de voyager et de les inciter à découvrir nos offres.
+
+Pour cela, vous allez créer votre première newsletter avec **Odoo**.
+
+Une newsletter est un e-mail envoyé à plusieurs clients pour leur communiquer des informations, présenter des nouveautés ou proposer des offres commerciales.
+
+---
+
+## 1. Préparer votre newsletter
+
+Vous allez créer une newsletter pour donner envie aux clients de réserver leurs prochaines vacances.
+
+Vous pouvez vous inspirer des offres que vous avez créées lors de la mission précédente.
+
+### À vous de réfléchir !
+
+**Quel sera le thème de votre newsletter ?**
+
+Votre réponse :
+
+**Quelle offre souhaitez-vous mettre en avant ?**
+
+Votre réponse :
+
+**Quel est l'objectif de votre newsletter ?**
+
+Votre réponse :
+
+---
+
+## 2. Découvrir comment créer une newsletter sur Odoo
+
+Connectez-vous à votre compte Odoo.
+
+### Étape 1 — Accéder à l'application
+
+1. Depuis la page d'accueil d'Odoo, recherchez l'application **Email Marketing** ou **Marketing par e-mail**.
+2. Cliquez sur l'application.
+3. Cliquez sur **Nouveau** pour créer une campagne.
+
+Si vous ne trouvez pas cette application, demandez de l'aide à votre professeur.
+
+### Étape 2 — Préparer votre campagne
+
+Complétez les informations de votre campagne.
+
+**Nom de la campagne :**
+
+Exemple : Newsletter — Vacances en famille
+
+Votre réponse :
+
+**Objet du mail :**
+
+L'objet est le texte que le client verra dans sa boîte mail avant d'ouvrir votre newsletter.
+
+Exemple : ☀️ Et si vos prochaines vacances étaient inoubliables ?
+
+Votre réponse :
+
+### Étape 3 — Créer le contenu de votre newsletter
+
+Odoo vous propose des modèles et des blocs de construction pour créer votre newsletter.
+
+Vous pouvez ajouter :
+
+- Des titres et des textes.
+- Des images.
+- Des boutons.
+- Des liens vers votre site Internet.
+
+Votre newsletter doit comporter :
+
+- Le nom de notre agence.
+- Un titre accrocheur.
+- Une courte présentation de notre agence.
+- Une offre commerciale attractive.
+- Une image en lien avec votre destination.
+- Un bouton pour découvrir l'offre ou accéder à notre site Internet.
+
+### Étape 4 — Choisir les destinataires
+
+Dans votre campagne, recherchez la partie consacrée aux destinataires.
+
+Sélectionnez les contacts ou la liste de diffusion indiqués par votre professeur.
+
+Ne choisissez pas de destinataires au hasard.
+
+### Étape 5 — Vérifier votre newsletter
+
+Avant l'envoi, vérifiez :
+
+- L'orthographe et la présentation.
+- Les informations concernant l'offre.
+- Les liens et les boutons.
+- Les destinataires sélectionnés.
+
+Utilisez l'aperçu ou l'envoi de test proposé par Odoo si cette fonctionnalité est disponible.
+
+**Attention : ne cliquez pas sur Envoyer à tous les destinataires sans l'autorisation de votre professeur.**
+
+---
+
+## 3. Exemple de newsletter à reproduire
+
+Vous pouvez vous inspirer de cet exemple pour construire votre propre newsletter.
+
+### ☀️ CAP SUR LES VACANCES !
+
+*Votre prochaine aventure commence ici…*
+
+Envie de soleil, de détente et de moments inoubliables en famille ?
+
+Notre agence de voyages vous accompagne dans l'organisation de vos prochaines vacances.
+
+Découvrez notre offre spéciale et laissez-vous tenter par une destination de rêve !
+
+### 🌴 DIRECTION LA TUNISIE !
+
+**Une semaine au soleil pour toute la famille !**
+
+Imaginez-vous au bord d'une piscine, les pieds dans le sable chaud, pendant que vos enfants profitent des activités proposées par l'hôtel.
+
+Notre offre spéciale famille :
+
+- 7 nuits en hôtel 4 étoiles.
+- Séjour en formule tout compris.
+- Activités pour les enfants.
+- Piscine et accès à la plage.
+
+### 🎁 UNE OFFRE À NE PAS MANQUER !
+
+**-50 % sur le séjour du 2e enfant !**
+
+Offre fictive, valable selon les conditions de l'offre.
+
+### PRÊTS À PARTIR ?
+
+N'attendez plus pour organiser vos prochaines vacances !
+
+**[DÉCOUVRIR NOS OFFRES]**
+
+Retrouvez toutes nos destinations sur notre site Internet ou contactez notre équipe pour préparer votre prochain voyage.
+
+À très bientôt !
+
+**Votre agence de voyages**
+
+*Le voyage de vos rêves commence avec nous !*
+
+---
+
+## 4. Faire le bilan
+
+**1. Quel est l'objectif principal d'une newsletter ?**
+
+Votre réponse :
+
+**2. Pourquoi est-il important de choisir un objet accrocheur ?**
+
+Votre réponse :
+
+**3. Quelle action souhaitez-vous que le client réalise après avoir lu votre newsletter ?**
+
+Votre réponse :
+
+**4. Comment pouvez-vous savoir si votre newsletter a intéressé les clients ?**
+
+Votre réponse :
+
+---
+
+## 5. Travail à rendre
+
+Votre travail doit comporter :
+
+- Une newsletter créée dans Odoo.
+- Un objet accrocheur.
+- Une offre commerciale attractive.
+- Une présentation soignée.
+- Les réponses aux questions de bilan.
+
+**Faites valider votre newsletter par votre professeur avant l'envoi définitif.**
+
+---
+
+## 💡 Compétences mobilisées
+
+- Communiquer avec les clients.
+- Valoriser une offre commerciale.
+- Utiliser un outil numérique de communication.
+- Concevoir un support de communication adapté à une cible.
