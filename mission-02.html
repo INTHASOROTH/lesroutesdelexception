@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -81,7 +80,7 @@ h3 {
   border-radius: 14px;
   padding: 25px;
   margin: 25px 0;
-  box-shadow: 0 4px 12px rgba(16,43,80,0.06);
+  box-shadow: 0 4px 12px rgba(16, 43, 80, 0.06);
 }
 
 .numero {
@@ -118,7 +117,9 @@ label {
   color: var(--bleu);
 }
 
-input, textarea, select {
+input,
+textarea,
+select {
   width: 100%;
   padding: 12px;
   margin-top: 6px;
@@ -158,14 +159,6 @@ textarea.longue {
   background: #244b7b;
 }
 
-.lien-or {
-  background: #9a6b00;
-}
-
-.lien-or:hover {
-  background: #795300;
-}
-
 .tableau {
   width: 100%;
   border-collapse: collapse;
@@ -185,9 +178,10 @@ textarea.longue {
   color: white;
 }
 
-.tableau textarea {
-  min-width: 120px;
-  min-height: 80px;
+.tableau input,
+.tableau textarea,
+.tableau select {
+  min-width: 110px;
 }
 
 button {
@@ -232,6 +226,11 @@ footer {
   .tableau {
     font-size: 14px;
   }
+
+  .tableau th,
+  .tableau td {
+    padding: 6px;
+  }
 }
 
 @media print {
@@ -239,7 +238,8 @@ footer {
     background: white;
   }
 
-  button, .ressources, .lien {
+  button,
+  .ressources {
     display: none;
   }
 
@@ -270,262 +270,227 @@ footer {
 <div class="contexte">
   <strong>Contexte professionnel</strong>
   <p>
-  Le marché du tourisme évolue constamment. Les habitudes et les attentes
-  des voyageurs changent. Notre agence souhaite mieux connaître les
-  nouvelles tendances du tourisme afin d'adapter son offre aux attentes
-  de ses clients.
+    Le marché du tourisme évolue constamment. Les habitudes et les attentes
+    des voyageurs changent. Notre agence souhaite mieux connaître les
+    nouvelles tendances du tourisme afin d'adapter son offre aux attentes
+    de ses clients.
   </p>
 
   <strong>Votre mission</strong>
   <p>
-  Vous êtes chargé(e) d'étudier les tendances actuelles du marché du
-  tourisme et de vérifier si notre agence propose des offres adaptées.
-  Vous devrez ensuite formuler une proposition d'amélioration de
-  notre offre commerciale.
+    Vous êtes chargé(e) d'étudier les tendances actuelles du marché du
+    tourisme et de vérifier si notre agence propose des offres adaptées.
+    Vous devrez ensuite formuler une proposition d'amélioration de
+    notre offre commerciale.
   </p>
 </div>
 
 <form id="mission">
 
 <section class="carte">
-<h2>Étape 1 – Découvrir notre agence</h2>
+  <h2>Étape 1 – Découvrir notre agence</h2>
 
-<p>
-Connectez-vous au site Internet de notre agence sur Odoo à l'aide de
-vos identifiants personnels. Consultez les différentes rubriques du
-site et identifiez les destinations et les types de séjours proposés.
-</p>
+  <p>
+    Connectez-vous au site Internet de notre agence sur Odoo à l'aide de
+    vos identifiants personnels. Consultez les différentes rubriques du
+    site et identifiez les destinations et les types de séjours proposés.
+  </p>
 
-<div class="ressources">
-  <a class="lien"
-     href="https://odoo-1-c13442-2.educpda.fr/"
-     target="_blank"
-     rel="noopener">
-    Accéder au site de l'agence sur Odoo
-  </a>
-</div>
+  <div class="ressources">
+    <a class="lien"
+       href="https://odoo-1-c13442-2.educpda.fr/"
+       target="_blank"
+       rel="noopener">
+      Accéder au site de l'agence sur Odoo
+    </a>
+  </div>
 
-<label for="destinations">
-1. Quelles sont les principales destinations proposées par notre agence ?
-</label>
-<textarea id="destinations" placeholder="Indiquez les destinations observées sur Odoo..."></textarea>
+  <label for="destinations">
+    1. Quelles sont les principales destinations proposées par notre agence ?
+  </label>
+  <textarea id="destinations" placeholder="Indiquez les destinations observées sur Odoo..."></textarea>
 
-<label for="sejours">
-2. Quels types de séjours ou d'activités sont proposés ?
-</label>
-<textarea id="sejours" placeholder="Décrivez les séjours et activités proposés..."></textarea>
+  <label for="sejours">
+    2. Quels types de séjours ou d'activités sont proposés ?
+  </label>
+  <textarea id="sejours" placeholder="Décrivez les séjours et activités proposés..."></textarea>
 </section>
 
 <section class="carte">
-<h2>Étape 2 – Rechercher les tendances du marché</h2>
+  <h2>Étape 2 – Rechercher les tendances du marché</h2>
 
-<p>
-Effectuez des recherches sur Internet afin d'identifier les nouvelles
-tendances du tourisme.
-</p>
+  <p>
+    Effectuez des recherches sur Internet afin d'identifier les nouvelles
+    tendances du tourisme.
+  </p>
 
-<div class="note">
-<strong>Quelques pistes de recherche :</strong>
-<ul>
-  <li>Le tourisme responsable et écologique.</li>
-  <li>Les séjours insolites.</li>
-  <li>Le tourisme de proximité.</li>
-  <li>Les voyages bien-être.</li>
-  <li>Les séjours personnalisés.</li>
-</ul>
-</div>
+  <div class="note">
+    <strong>Quelques pistes de recherche :</strong>
+    <ul>
+      <li>Le tourisme responsable et écologique.</li>
+      <li>Les séjours insolites.</li>
+      <li>Le tourisme de proximité.</li>
+      <li>Les voyages bien-être.</li>
+      <li>Les séjours personnalisés.</li>
+    </ul>
+  </div>
 
-<h3>Quelques ressources pour commencer</h3>
+  <h3>Quelques ressources pour commencer</h3>
 
-<div class="ressources">
-  <a class="lien" href="https://www.atout-france.fr/"
-     target="_blank" rel="noopener">
-    Atout France
-  </a>
+  <div class="ressources">
+    <a class="lien" href="https://www.atout-france.fr/" target="_blank" rel="noopener">Atout France</a>
+    <a class="lien" href="https://www.france.fr/" target="_blank" rel="noopener">France.fr</a>
+    <a class="lien" href="https://www.ademe.fr/" target="_blank" rel="noopener">ADEME</a>
+  </div>
 
-  <a class="lien" href="https://www.france.fr/"
-     target="_blank" rel="noopener">
-    France.fr
-  </a>
+  <p>
+    Vous pouvez également utiliser un moteur de recherche pour trouver
+    des articles récents. Pensez à noter les sources de vos informations.
+  </p>
 
-  <a class="lien" href="https://www.ademe.fr/"
-     target="_blank" rel="noopener">
-    ADEME
-  </a>
-</div>
+  <h3>Tendance n° 1</h3>
+  <label for="tendance1">Nom de la tendance</label>
+  <input id="tendance1" type="text" placeholder="Exemple : tourisme responsable">
 
-<p>
-Vous pouvez également utiliser un moteur de recherche pour trouver
-des articles récents. Pensez à noter les sources de vos informations.
-</p>
+  <label for="info1">Information trouvée sur Internet</label>
+  <textarea id="info1" placeholder="Expliquez ce que vous avez découvert..."></textarea>
 
-<h3>Tendance n° 1</h3>
+  <label for="source1">Source utilisée (nom du site et lien)</label>
+  <input id="source1" type="text" placeholder="Nom du site et adresse de la page">
 
-<label for="tendance1">Nom de la tendance</label>
-<input id="tendance1" type="text" placeholder="Exemple : tourisme responsable">
+  <h3>Tendance n° 2</h3>
+  <label for="tendance2">Nom de la tendance</label>
+  <input id="tendance2" type="text" placeholder="Indiquez une autre tendance">
 
-<label for="info1">Information trouvée sur Internet</label>
-<textarea id="info1" placeholder="Expliquez ce que vous avez découvert..."></textarea>
+  <label for="info2">Information trouvée sur Internet</label>
+  <textarea id="info2" placeholder="Expliquez ce que vous avez découvert..."></textarea>
 
-<label for="source1">Source utilisée (nom du site et lien)</label>
-<input id="source1" type="text" placeholder="Nom du site et adresse de la page">
+  <label for="source2">Source utilisée (nom du site et lien)</label>
+  <input id="source2" type="text" placeholder="Nom du site et adresse de la page">
 
-<h3>Tendance n° 2</h3>
+  <h3>Tendance n° 3</h3>
+  <label for="tendance3">Nom de la tendance</label>
+  <input id="tendance3" type="text" placeholder="Indiquez une troisième tendance">
 
-<label for="tendance2">Nom de la tendance</label>
-<input id="tendance2" type="text" placeholder="Indiquez une autre tendance">
+  <label for="info3">Information trouvée sur Internet</label>
+  <textarea id="info3" placeholder="Expliquez ce que vous avez découvert..."></textarea>
 
-<label for="info2">Information trouvée sur Internet</label>
-<textarea id="info2" placeholder="Expliquez ce que vous avez découvert..."></textarea>
-
-<label for="source2">Source utilisée (nom du site et lien)</label>
-<input id="source2" type="text" placeholder="Nom du site et adresse de la page">
-
-<h3>Tendance n° 3</h3>
-
-<label for="tendance3">Nom de la tendance</label>
-<input id="tendance3" type="text" placeholder="Indiquez une troisième tendance">
-
-<label for="info3">Information trouvée sur Internet</label>
-<textarea id="info3" placeholder="Expliquez ce que vous avez découvert..."></textarea>
-
-<label for="source3">Source utilisée (nom du site et lien)</label>
-<input id="source3" type="text" placeholder="Nom du site et adresse de la page">
-
+  <label for="source3">Source utilisée (nom du site et lien)</label>
+  <input id="source3" type="text" placeholder="Nom du site et adresse de la page">
 </section>
 
 <section class="carte">
-<h2>Étape 3 – Comparer avec l'offre de notre agence</h2>
+  <h2>Étape 3 – Comparer avec l'offre de notre agence</h2>
 
-<p>
-Pour chaque tendance identifiée, vérifiez si notre agence propose
-déjà une offre correspondante sur son site Internet.
-</p>
+  <p>
+    Pour chaque tendance identifiée, vérifiez si notre agence propose
+    déjà une offre correspondante sur son site Internet.
+  </p>
 
-<div class="ressources">
-  <a class="lien"
-     href="https://odoo-1-c13442-2.educpda.fr/"
-     target="_blank"
-     rel="noopener">
-    Consulter les offres de l'agence sur Odoo
-  </a>
-</div>
+  <div class="ressources">
+    <a class="lien"
+       href="https://odoo-1-c13442-2.educpda.fr/"
+       target="_blank"
+       rel="noopener">
+      Consulter les offres de l'agence sur Odoo
+    </a>
+  </div>
 
-<table class="tableau">
-<thead>
-<tr>
-  <th>Tendance identifiée</th>
-  <th>Offre correspondante sur Odoo</th>
-  <th>Oui / Non</th>
-</tr>
-</thead>
-
-<tbody>
-<tr>
-  <td><input id="comp_tendance1" type="text" placeholder="Tendance n° 1"></td>
-  <td><textarea id="comp_offre1" placeholder="Offre repérée ou aucune offre..."></textarea></td>
-  <td>
-    <select id="comp_oui1">
-      <option value="">Choisir</option>
-      <option>Oui</option>
-      <option>Non</option>
-    </select>
-  </td>
-</tr>
-
-<tr>
-  <td><input id="comp_tendance2" type="text" placeholder="Tendance n° 2"></td>
-  <td><textarea id="comp_offre2" placeholder="Offre repérée ou aucune offre..."></textarea></td>
-  <td>
-    <select id="comp_oui2">
-      <option value="">Choisir</option>
-      <option>Oui</option>
-      <option>Non</option>
-    </select>
-  </td>
-</tr>
-
-<tr>
-  <td><input id="comp_tendance3" type="text" placeholder="Tendance n° 3"></td>
-  <td><textarea id="comp_offre3" placeholder="Offre repérée ou aucune offre..."></textarea></td>
-  <td>
-    <select id="comp_oui3">
-      <option value="">Choisir</option>
-      <option>Oui</option>
-      <option>Non</option>
-    </select>
-  </td>
-</tr>
-</tbody>
-</table>
-
+  <table class="tableau">
+    <thead>
+      <tr>
+        <th>Tendance identifiée</th>
+        <th>Offre correspondante sur Odoo</th>
+        <th>Oui / Non</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><input id="comp_tendance1" data-titre="Comparaison – Tendance 1" type="text" placeholder="Tendance n° 1"></td>
+        <td><textarea id="comp_offre1" data-titre="Comparaison – Offre 1" placeholder="Offre repérée ou aucune offre..."></textarea></td>
+        <td>
+          <select id="comp_oui1" data-titre="Comparaison – Offre présente 1">
+            <option value="">Choisir</option>
+            <option>Oui</option>
+            <option>Non</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td><input id="comp_tendance2" data-titre="Comparaison – Tendance 2" type="text" placeholder="Tendance n° 2"></td>
+        <td><textarea id="comp_offre2" data-titre="Comparaison – Offre 2" placeholder="Offre repérée ou aucune offre..."></textarea></td>
+        <td>
+          <select id="comp_oui2" data-titre="Comparaison – Offre présente 2">
+            <option value="">Choisir</option>
+            <option>Oui</option>
+            <option>Non</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td><input id="comp_tendance3" data-titre="Comparaison – Tendance 3" type="text" placeholder="Tendance n° 3"></td>
+        <td><textarea id="comp_offre3" data-titre="Comparaison – Offre 3" placeholder="Offre repérée ou aucune offre..."></textarea></td>
+        <td>
+          <select id="comp_oui3" data-titre="Comparaison – Offre présente 3">
+            <option value="">Choisir</option>
+            <option>Oui</option>
+            <option>Non</option>
+          </select>
+        </td>
+      </tr>
+    </tbody>
+  </table>
 </section>
 
 <section class="carte">
-<h2>Étape 4 – Proposer une amélioration</h2>
+  <h2>Étape 4 – Proposer une amélioration</h2>
 
-<p>
-Choisissez une tendance qui pourrait intéresser les clients
-de notre agence.
-</p>
+  <p>
+    Choisissez une tendance qui pourrait intéresser les clients
+    de notre agence.
+  </p>
 
-<label for="choix">
-1. Quelle tendance avez-vous choisie ?
-</label>
-<textarea id="choix" placeholder="Indiquez la tendance retenue..."></textarea>
+  <label for="choix">1. Quelle tendance avez-vous choisie ?</label>
+  <textarea id="choix" placeholder="Indiquez la tendance retenue..."></textarea>
 
-<label for="interet">
-2. Pourquoi cette tendance peut-elle intéresser les clients ?
-</label>
-<textarea id="interet" placeholder="Expliquez les attentes des clients concernés..."></textarea>
+  <label for="interet">2. Pourquoi cette tendance peut-elle intéresser les clients ?</label>
+  <textarea id="interet" placeholder="Expliquez les attentes des clients concernés..."></textarea>
 
-<label for="offreexistante">
-3. Notre agence propose-t-elle déjà une offre correspondante ?
-</label>
-<textarea id="offreexistante" placeholder="Appuyez-vous sur votre comparaison avec Odoo..."></textarea>
+  <label for="offreexistante">3. Notre agence propose-t-elle déjà une offre correspondante ?</label>
+  <textarea id="offreexistante" placeholder="Appuyez-vous sur votre comparaison avec Odoo..."></textarea>
 
-<label for="amelioration">
-4. Quelle nouvelle offre ou amélioration pourriez-vous proposer ?
-</label>
-<textarea class="longue" id="amelioration" placeholder="Décrivez votre proposition : destination, séjour, activités, services..."></textarea>
+  <label for="amelioration">4. Quelle nouvelle offre ou amélioration pourriez-vous proposer ?</label>
+  <textarea class="longue" id="amelioration" placeholder="Décrivez votre proposition : destination, séjour, activités, services..."></textarea>
 
-<label for="justification">
-5. Justifiez votre proposition à l'aide de vos recherches.
-</label>
-<textarea class="longue" id="justification" placeholder="Utilisez les informations recueillies et vos sources pour justifier votre choix..."></textarea>
-
+  <label for="justification">5. Justifiez votre proposition à l'aide de vos recherches.</label>
+  <textarea class="longue" id="justification" placeholder="Utilisez les informations recueillies et vos sources pour justifier votre choix..."></textarea>
 </section>
 
 </form>
 
 <section class="carte">
-<h2>Votre travail est terminé ?</h2>
+  <h2>Votre travail est terminé ?</h2>
 
-<p>
-Vérifiez que toutes les questions sont complétées et que les sources
-de vos recherches sont indiquées.
-</p>
+  <p>
+    Vérifiez que toutes les questions sont complétées et que les sources
+    de vos recherches sont indiquées.
+  </p>
 
-<button type="button" onclick="telecharger()">
-Télécharger mes réponses
-</button>
+  <button type="button" onclick="telecharger()">Télécharger mes réponses</button>
+  <button type="button" class="bouton-or" onclick="window.print()">Imprimer / Enregistrer en PDF</button>
 
-<button type="button" class="bouton-or" onclick="window.print()">
-Imprimer / Enregistrer en PDF
-</button>
+  <p id="message" aria-live="polite"></p>
 
-<p id="message" aria-live="polite"></p>
-
-<div class="note">
-<strong>À déposer :</strong><br>
-Votre fiche complétée selon les consignes de votre professeur.
-</div>
+  <div class="note">
+    <strong>À déposer :</strong><br>
+    Votre fiche complétée selon les consignes de votre professeur.
+  </div>
 </section>
 
 </main>
 
 <footer>
-Les Routes de l'Exception • Votre aventure professionnelle commence ici
+  Les Routes de l'Exception • Votre aventure professionnelle commence ici
 </footer>
 
 <script>
@@ -534,17 +499,17 @@ function telecharger() {
     "#mission input, #mission textarea, #mission select"
   );
 
-  let contenu = "LES ROUTES DE L'EXCEPTION\nMISSION 2 – TENDANCES DU MARCHE\n\n";
+  let contenu = "LES ROUTES DE L'EXCEPTION\nMISSION 2 – TENDANCES DU MARCHÉ\n\n";
 
   champs.forEach(champ => {
     const label = document.querySelector('label[for="' + champ.id + '"]');
-    const titre = label ? label.innerText : champ.id;
+    const titre = champ.dataset.titre || (label ? label.innerText : champ.id);
 
     contenu += titre + "\n";
     contenu += (champ.value.trim() || "Non renseigné") + "\n\n";
   });
 
-  const fichier = new Blob([contenu], {
+  const fichier = new Blob(["\uFEFF" + contenu], {
     type: "text/plain;charset=utf-8"
   });
 
@@ -553,7 +518,9 @@ function telecharger() {
 
   lien.href = url;
   lien.download = "mission-02-reponses.txt";
+  document.body.appendChild(lien);
   lien.click();
+  lien.remove();
 
   URL.revokeObjectURL(url);
 
