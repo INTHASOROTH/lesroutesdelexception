@@ -1,0 +1,460 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mission 15 - Proposer des services associés</title>
+
+<style>
+:root {
+    --bleu: #164e63;
+    --turquoise: #dceff0;
+    --orange: #e8a34b;
+    --fond: #f5f8fa;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--fond);
+    color: #263746;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.banniere {
+    width: 100%;
+    display: block;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+h1 {
+    color: var(--bleu);
+    text-align: center;
+    font-size: 28px;
+}
+
+h2 {
+    color: var(--bleu);
+    border-bottom: 2px solid var(--orange);
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: var(--bleu);
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+.consigne {
+    background: var(--turquoise);
+    padding: 15px;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 5px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aab9c2;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th, td {
+    border: 1px solid #b7c5cc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background: var(--turquoise);
+}
+
+td textarea {
+    min-height: 90px;
+}
+
+a {
+    color: #126a8a;
+    font-weight: bold;
+}
+
+button {
+    background: var(--bleu);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 13px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 8px 5px 8px 0;
+}
+
+button:hover {
+    background: #0e3949;
+}
+
+.boutons {
+    text-align: center;
+    margin: 25px 0;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 10px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+    }
+
+    button {
+        display: none;
+    }
+
+    .card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        break-inside: avoid;
+    }
+
+    textarea, input {
+        border: 1px solid #888;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- BANNIÈRE DE L'AGENCE -->
+<img src="bannière.png"
+     alt="Bannière de l'agence de voyages"
+     class="banniere">
+
+<h1>MISSION 15 : PROPOSER DES SERVICES ASSOCIÉS</h1>
+
+<!-- PRÉSENTATION -->
+<div class="card">
+
+<h2>Votre mission</h2>
+
+<p>
+Un client souhaite réserver un voyage auprès de notre agence.
+Votre rôle est de lui proposer des services complémentaires
+adaptés à ses besoins afin de rendre son séjour plus agréable
+et de lui faciliter son voyage.
+</p>
+
+<div class="consigne">
+<strong>Votre objectif :</strong>
+rechercher des services associés, comprendre leur utilité
+et construire une proposition commerciale personnalisée.
+</div>
+
+<label>Nom et prénom :</label>
+<input type="text" placeholder="Saisissez votre nom">
+
+<label>Classe :</label>
+<input type="text" placeholder="Votre classe">
+
+</div>
+
+<!-- ÉTAPE 1 -->
+<div class="card">
+
+<h2>Étape 1 – Découvrir les services associés</h2>
+
+<p>
+Effectuez des recherches sur Internet pour découvrir les services
+complémentaires proposés par les agences de voyages.
+</p>
+
+<p><strong>Quelques pistes de recherche :</strong></p>
+
+<ul>
+<li>
+<a href="https://www.google.com/search?q=services+associ%C3%A9s+agence+de+voyages"
+target="_blank">
+Rechercher les services associés d'une agence de voyages
+</a>
+</li>
+
+<li>
+<a href="https://www.google.com/search?q=assurance+voyage+assistance+annulation"
+target="_blank">
+Découvrir les assurances et assistances voyage
+</a>
+</li>
+
+<li>
+<a href="https://www.google.com/search?q=services+compl%C3%A9mentaires+voyage+transfert+location+voiture"
+target="_blank">
+Découvrir les services complémentaires d'un séjour
+</a>
+</li>
+</ul>
+
+<label>1. Qu'est-ce qu'un service associé ?</label>
+<textarea placeholder="Rédigez votre réponse après vos recherches..."></textarea>
+
+<label>2. Citez au moins 5 services associés proposés par une agence de voyages.</label>
+<textarea placeholder="Indiquez les services que vous avez trouvés..."></textarea>
+
+<label>3. Quel est l'intérêt de proposer ces services au client ?</label>
+<textarea placeholder="Expliquez votre réponse..."></textarea>
+
+<label>4. Quel est l'intérêt pour l'agence de voyages ?</label>
+<textarea placeholder="Expliquez votre réponse..."></textarea>
+
+</div>
+
+<!-- ÉTAPE 2 -->
+<div class="card">
+
+<h2>Étape 2 – Identifier les besoins du client</h2>
+
+<p>
+Un client réserve un séjour de 7 jours en Espagne pour 2 adultes
+et 2 enfants. Il souhaite profiter de ses vacances sans se soucier
+de l'organisation.
+</p>
+
+<p>
+Il précise qu'il voyage en avion, qu'il ne souhaite pas louer de voiture
+et qu'il aimerait être accompagné en cas de problème pendant son séjour.
+</p>
+
+<label>1. Quels sont les besoins de ce client ?</label>
+<textarea placeholder="Identifiez les besoins du client..."></textarea>
+
+<label>2. Quels services associés pourriez-vous lui proposer ?</label>
+<textarea placeholder="Proposez des services adaptés à ses besoins..."></textarea>
+
+<label>3. Justifiez vos choix.</label>
+<textarea placeholder="Expliquez pourquoi ces services sont adaptés..."></textarea>
+
+</div>
+
+<!-- ÉTAPE 3 -->
+<div class="card">
+
+<h2>Étape 3 – Comparer les services proposés</h2>
+
+<p>
+Choisissez 3 services associés et recherchez des informations
+sur leur fonctionnement et leur prix.
+</p>
+
+<p>
+Vous pouvez utiliser les sites des agences de voyages,
+des compagnies aériennes ou des prestataires spécialisés.
+</p>
+
+<table>
+<thead>
+<tr>
+<th>Service associé</th>
+<th>À quoi sert-il ?</th>
+<th>Prix recherché</th>
+<th>Source de l'information</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td><textarea placeholder="Service 1"></textarea></td>
+<td><textarea placeholder="Utilité"></textarea></td>
+<td><textarea placeholder="Prix"></textarea></td>
+<td><textarea placeholder="Site consulté"></textarea></td>
+</tr>
+
+<tr>
+<td><textarea placeholder="Service 2"></textarea></td>
+<td><textarea placeholder="Utilité"></textarea></td>
+<td><textarea placeholder="Prix"></textarea></td>
+<td><textarea placeholder="Site consulté"></textarea></td>
+</tr>
+
+<tr>
+<td><textarea placeholder="Service 3"></textarea></td>
+<td><textarea placeholder="Utilité"></textarea></td>
+<td><textarea placeholder="Prix"></textarea></td>
+<td><textarea placeholder="Site consulté"></textarea></td>
+</tr>
+</tbody>
+</table>
+
+<label>Quel service vous semble le plus intéressant pour le client ? Pourquoi ?</label>
+<textarea placeholder="Justifiez votre choix..."></textarea>
+
+</div>
+
+<!-- ÉTAPE 4 -->
+<div class="card">
+
+<h2>Étape 4 – Construire votre proposition commerciale</h2>
+
+<p>
+Vous allez maintenant préparer une proposition personnalisée
+pour le client de l'étape 2.
+</p>
+
+<label>1. Rappelez les besoins principaux du client.</label>
+<textarea placeholder="Besoins du client..."></textarea>
+
+<label>2. Sélectionnez 3 services associés adaptés.</label>
+
+<table>
+<thead>
+<tr>
+<th>Service proposé</th>
+<th>Argument commercial : pourquoi le proposer ?</th>
+<th>Prix</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td><textarea placeholder="Service 1"></textarea></td>
+<td><textarea placeholder="Argument"></textarea></td>
+<td><textarea placeholder="Prix"></textarea></td>
+</tr>
+
+<tr>
+<td><textarea placeholder="Service 2"></textarea></td>
+<td><textarea placeholder="Argument"></textarea></td>
+<td><textarea placeholder="Prix"></textarea></td>
+</tr>
+
+<tr>
+<td><textarea placeholder="Service 3"></textarea></td>
+<td><textarea placeholder="Argument"></textarea></td>
+<td><textarea placeholder="Prix"></textarea></td>
+</tr>
+</tbody>
+</table>
+
+<label>3. Rédigez votre proposition commerciale au client.</label>
+
+<textarea style="min-height:180px"
+placeholder="Bonjour Monsieur / Madame,
+
+Pour votre séjour en Espagne, je vous propose...
+
+Expliquez les services sélectionnés et leurs avantages pour le client.
+
+Terminez votre proposition par une formule de politesse.">
+</textarea>
+
+</div>
+
+<!-- BILAN -->
+<div class="card">
+
+<h2>Étape 5 – Mon bilan</h2>
+
+<label>Qu'avez-vous appris au cours de cette mission ?</label>
+<textarea placeholder="Rédigez votre bilan..."></textarea>
+
+<label>Quelles difficultés avez-vous rencontrées ?</label>
+<textarea placeholder="Expliquez vos difficultés..."></textarea>
+
+<label>Comment pourriez-vous améliorer votre proposition commerciale ?</label>
+<textarea placeholder="Proposez des améliorations..."></textarea>
+
+</div>
+
+<!-- BOUTONS -->
+<div class="boutons">
+
+<button onclick="window.print()">
+Imprimer ma mission
+</button>
+
+<button onclick="sauvegarder()">
+Enregistrer mes réponses
+</button>
+
+</div>
+
+</div>
+
+<script>
+function sauvegarder() {
+
+    const donnees = [];
+
+    document.querySelectorAll("input, textarea, select").forEach(champ => {
+        donnees.push(champ.value);
+    });
+
+    const fichier = new Blob(
+        [JSON.stringify(donnees, null, 2)],
+        {type: "application/json"}
+    );
+
+    const lien = document.createElement("a");
+    lien.href = URL.createObjectURL(fichier);
+    lien.download = "mission15_reponses.json";
+    lien.click();
+
+    URL.revokeObjectURL(lien.href);
+}
+</script>
+
+</body>
+</html>
