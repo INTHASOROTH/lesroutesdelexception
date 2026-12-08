@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Les Routes de l'Exception – Mes missions</title>
 
 <style>
@@ -212,6 +213,7 @@ select {
     height: 21px;
     flex-shrink: 0;
     accent-color: var(--vert);
+    cursor: pointer;
 }
 
 .mission-info {
@@ -222,6 +224,7 @@ select {
 .mission-info strong {
     display: block;
     margin-bottom: 4px;
+    line-height: 1.4;
 }
 
 .mission-info small {
@@ -263,6 +266,7 @@ select {
 /* AFFICHAGE SUR TELEPHONE */
 
 @media (max-width: 850px) {
+
     .contenu {
         grid-template-columns: 1fr;
         padding: 20px;
@@ -296,6 +300,7 @@ select {
 <body>
 
 <!-- BANNIERE DE L'AGENCE -->
+
 <img src="banniere.png"
      alt="Les Routes de l'Exception – Agence de voyages"
      class="banniere">
@@ -323,12 +328,13 @@ select {
             </p>
 
             <p>
-                Avancez à votre rythme, en respectant l'ordre des missions.
+                Avancez à votre rythme et respectez l'ordre des missions.
                 Chaque travail réalisé doit être téléchargé et déposé sur
                 Tribu.
             </p>
 
             <div class="encadre">
+
                 <strong>Avant de commencer :</strong>
 
                 <p>
@@ -336,9 +342,11 @@ select {
                     2. Vérifiez que votre travail est déposé sur Tribu.<br>
                     3. Cliquez sur la mission suivante.
                 </p>
+
             </div>
 
             <div class="encadre">
+
                 <strong>Pour chaque mission :</strong>
 
                 <p>
@@ -349,6 +357,7 @@ select {
                 <p>
                     Vous pouvez ensuite cocher la mission réalisée.
                 </p>
+
             </div>
 
             <a href="https://tribu.phm.education.gouv.fr/"
@@ -394,7 +403,11 @@ select {
                 </label>
 
                 <select id="derniereMission">
-                    <option value="0">Je n'ai encore terminé aucune mission</option>
+
+                    <option value="0">
+                        Je n'ai encore terminé aucune mission
+                    </option>
+
                     <option value="1">J'ai terminé la mission 1</option>
                     <option value="2">J'ai terminé la mission 2</option>
                     <option value="3">J'ai terminé la mission 3</option>
@@ -407,6 +420,7 @@ select {
                     <option value="10">J'ai terminé la mission 10</option>
                     <option value="11">J'ai terminé la mission 11</option>
                     <option value="12">J'ai terminé la mission 12</option>
+
                 </select>
 
             </div>
@@ -414,9 +428,7 @@ select {
             <!-- LISTE DES MISSIONS -->
 
             <div class="liste-missions" id="listeMissions">
-
                 <!-- Les missions sont générées automatiquement -->
-
             </div>
 
         </section>
@@ -432,22 +444,57 @@ select {
 
 <script>
 
-// TITRES DES MISSIONS
-// Tu pourras remplacer ces titres par les titres exacts.
+// TITRES ET LIENS DES 12 MISSIONS
 
 const missions = [
-    "Organiser les rendez-vous de l'agence",
-    "Découvrir l'agence",
-    "Découvrir les besoins de notre client",
-    "Réaliser votre premier devis dans Odoo",
-    "Mission 5",
-    "Mission 6",
-    "Trouver de nouveaux partenaires",
-    "Partir à la conquête de nouveaux clients",
-    "Mesurer les résultats de notre prospection",
-    "Réaliser un accueil téléphonique",
-    "Mission 11",
-    "Mettre à jour les fiches clients"
+    {
+        titre: "Découvrir notre entreprise",
+        lien: "https://inthasoroth.github.io/lesroutesdelexception/mission-01.html"
+    },
+    {
+        titre: "Étude de marché",
+        lien: "https://inthasoroth.github.io/lesroutesdelexception/mission-02.html"
+    },
+    {
+        titre: "Créer une offre commerciale",
+        lien: "https://inthasoroth.github.io/lesroutesdelexception/mission-03.html"
+    },
+    {
+        titre: "Faire connaître notre agence",
+        lien: "https://inthasoroth.github.io/lesroutesdelexception/mission-04.html"
+    },
+    {
+        titre: "Envoyer une newsletter",
+        lien: "https://inthasoroth.github.io/lesroutesdelexception/mission-05.html"
+    },
+    {
+        titre: "Organiser un jeu concours",
+        lien: "https://inthasoroth.github.io/lesroutesdelexception/mission-06.html"
+    },
+    {
+        titre: "Trouver de nouveaux partenaires professionnels",
+        lien: "https://inthasoroth.github.io/lesroutesdelexception/mission-07.html"
+    },
+    {
+        titre: "Trouver de nouveaux clients",
+        lien: "https://inthasoroth.github.io/lesroutesdelexception/mission-08.html"
+    },
+    {
+        titre: "Mesurer les résultats de la prospection",
+        lien: "https://inthasoroth.github.io/lesroutesdelexception/mission-09.html"
+    },
+    {
+        titre: "Réaliser un accueil téléphonique",
+        lien: "https://inthasoroth.github.io/lesroutesdelexception/mission-10.html"
+    },
+    {
+        titre: "Organiser les rendez-vous de l'agence",
+        lien: "https://inthasoroth.github.io/lesroutesdelexception/mission-11.html"
+    },
+    {
+        titre: "Mettre à jour les fichiers clients",
+        lien: "https://inthasoroth.github.io/lesroutesdelexception/mission-12.html"
+    }
 ];
 
 const totalMissions = missions.length;
@@ -461,7 +508,7 @@ const texteProgression = document.getElementById("texteProgression");
 
 // CREATION DES MISSIONS
 
-missions.forEach((titre, index) => {
+missions.forEach((mission, index) => {
 
     const numero = index + 1;
 
@@ -472,12 +519,16 @@ missions.forEach((titre, index) => {
     const checkbox = document.createElement("input");
     checkbox.type = "checkbox";
     checkbox.id = "check-" + numero;
+    checkbox.setAttribute(
+        "aria-label",
+        "Mission " + numero + " réalisée"
+    );
 
     const informations = document.createElement("div");
     informations.className = "mission-info";
 
     const nom = document.createElement("strong");
-    nom.textContent = "Mission " + numero + " – " + titre;
+    nom.textContent = "Mission " + numero + " – " + mission.titre;
 
     const description = document.createElement("small");
     description.id = "statut-" + numero;
@@ -487,7 +538,7 @@ missions.forEach((titre, index) => {
 
     const lien = document.createElement("a");
     lien.className = "lien-mission";
-    lien.href = "mission-" + String(numero).padStart(2, "0") + ".html";
+    lien.href = mission.lien;
     lien.textContent = "Accéder";
 
     const verrou = document.createElement("span");
@@ -510,14 +561,18 @@ function actualiserProgression() {
 
     const derniere = Number(choix.value);
 
-    const pourcent = Math.round((derniere / totalMissions) * 100);
+    const pourcent = Math.round(
+        (derniere / totalMissions) * 100
+    );
 
     pourcentage.textContent = pourcent + " %";
     barre.style.width = pourcent + "%";
 
     texteProgression.textContent =
-        derniere + " mission" + (derniere > 1 ? "s" : "") +
-        " réalisée" + (derniere > 1 ? "s" : "") +
+        derniere + " mission" +
+        (derniere > 1 ? "s" : "") +
+        " réalisée" +
+        (derniere > 1 ? "s" : "") +
         " sur " + totalMissions;
 
     for (let numero = 1; numero <= totalMissions; numero++) {
@@ -528,40 +583,47 @@ function actualiserProgression() {
         const lien = ligne.querySelector(".lien-mission");
         const verrou = ligne.querySelector(".lien-verrouille");
 
-        // Missions déjà réalisées
+        // MISSIONS DEJA REALISEES
 
         if (numero <= derniere) {
 
             ligne.className = "mission realisee";
             checkbox.checked = true;
             checkbox.disabled = false;
+
             statut.textContent = "Mission déclarée réalisée";
+
             lien.style.display = "inline-block";
             verrou.style.display = "none";
 
         }
 
-        // Mission suivante : accessible
+        // MISSION SUIVANTE : ACCESSIBLE
 
         else if (numero === derniere + 1) {
 
             ligne.className = "mission accessible";
             checkbox.checked = false;
             checkbox.disabled = false;
+
             statut.textContent = "Prochaine mission à réaliser";
+
             lien.style.display = "inline-block";
             verrou.style.display = "none";
 
         }
 
-        // Missions suivantes : verrouillées
+        // MISSIONS SUIVANTES : VERROUILLEES
 
         else {
 
             ligne.className = "mission verrouillee";
             checkbox.checked = false;
             checkbox.disabled = true;
-            statut.textContent = "À réaliser après la mission précédente";
+
+            statut.textContent =
+                "À réaliser après la mission précédente";
+
             lien.style.display = "none";
             verrou.style.display = "inline-block";
 
@@ -571,7 +633,7 @@ function actualiserProgression() {
 
 }
 
-// SI L'ELEVE COCHE UNE MISSION
+// SI L'ELEVE COCHE OU DECOCHE UNE MISSION
 
 document.addEventListener("change", function(event) {
 
@@ -579,16 +641,14 @@ document.addEventListener("change", function(event) {
         return;
     }
 
-    const numero = Number(event.target.id.replace("check-", ""));
+    const numero = Number(
+        event.target.id.replace("check-", "")
+    );
 
     if (event.target.checked) {
-
         choix.value = numero;
-
     } else {
-
         choix.value = numero - 1;
-
     }
 
     actualiserProgression();
