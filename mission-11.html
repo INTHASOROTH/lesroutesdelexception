@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mission 1 - Organiser les rendez-vous</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+.banniere {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+h1 {
+    color: #264653;
+    text-align: center;
+}
+h2 {
+    color: #2a9d8f;
+    border-bottom: 2px solid #2a9d8f;
+    padding-bottom: 5px;
+}
+.encadre {
+    background: #e8f4f2;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+.mission {
+    background: #fff3cd;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+.etape {
+    background: #f8f9fa;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 5px solid #2a9d8f;
+    border-radius: 5px;
+}
+.reponse {
+    width: 100%;
+    min-height: 80px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    margin-top: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+.petite-reponse {
+    min-height: 50px;
+}
+.bouton {
+    display: inline-block;
+    background: #264653;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin: 5px;
+}
+.bouton:hover {
+    background: #2a9d8f;
+}
+.consigne {
+    color: #555;
+    font-style: italic;
+}
+.signature {
+    text-align: center;
+    color: #777;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- BANNIERE -->
+<img src="banniere.png"
+     alt="Les Routes de l'Exception"
+     class="banniere">
+
+<h1>MISSION 1</h1>
+<h2>Organiser les rendez-vous de l'agence</h2>
+
+<p><strong>Service :</strong> Accueil et relation client</p>
+
+<div class="encadre">
+<h2>Contexte professionnel</h2>
+
+L'agence Les Routes de l'Exception accueille des clients
+qui souhaitent préparer leurs prochaines vacances.
+
+Les conseillers doivent recevoir les clients sur rendez-vous
+afin de leur proposer des séjours adaptés à leurs besoins.
+
+Pour faciliter l'organisation de l'agence, vous allez utiliser
+Odoo et son calendrier partagé.
+</div>
+
+<div class="mission">
+<h2>Votre mission</h2>
+
+Vous êtes chargé(e) d'organiser les rendez-vous des clients
+avec les conseillers de l'agence.
+
+À partir des demandes de rendez-vous mises à votre disposition
+par votre responsable, vous devez :
+
+<ul>
+<li>Consulter les disponibilités des conseillers.</li>
+<li>Repérer les créneaux libres.</li>
+<li>Choisir un créneau adapté à chaque client.</li>
+<li>Enregistrer les rendez-vous dans Odoo.</li>
+<li>Vérifier que les rendez-vous sont correctement planifiés.</li>
+</ul>
+</div>
+
+<h2>Étape 1 – Découvrir Odoo</h2>
+
+<p>
+Connectez-vous à votre espace Odoo avec vos identifiants.
+</p>
+
+<p>
+<a href="https://odoo-1-c13442-2.educpda.fr/"
+   target="_blank"
+   class="bouton">
+Accéder à Odoo
+</a>
+</p>
+
+<p class="consigne">
+Recherchez l'application Calendrier et ouvrez-la.
+</p>
+
+<p>
+1. Quel est le nom de l'application utilisée pour organiser
+les rendez-vous ?
+</p>
+
+<textarea class="reponse petite-reponse"
+placeholder="Votre réponse..."></textarea>
+
+<p>
+2. Quels éléments peut-on retrouver dans le calendrier ?
+</p>
+
+<textarea class="reponse"
+placeholder="Votre réponse..."></textarea>
+
+<h2>Étape 2 – Consulter les disponibilités</h2>
+
+<p>
+Consultez les agendas des conseillers de l'agence.
+Repérez les jours et les horaires auxquels ils sont disponibles.
+</p>
+
+<p>
+1. Pourquoi est-il important de consulter les disponibilités
+avant de fixer un rendez-vous ?
+</p>
+
+<textarea class="reponse"
+placeholder="Votre réponse..."></textarea>
+
+<p>
+2. Que risque-t-on si deux rendez-vous sont organisés
+au même moment pour un même conseiller ?
+</p>
+
+<textarea class="reponse"
+placeholder="Votre réponse..."></textarea>
+
+<h2>Étape 3 – Organiser les rendez-vous</h2>
+
+<p>
+À partir des demandes de rendez-vous fournies par votre
+responsable, choisissez un créneau adapté à chaque client.
+</p>
+
+<p>
+Enregistrez ensuite les rendez-vous dans le calendrier Odoo.
+</p>
+
+<p class="consigne">
+Pensez à renseigner le client, le conseiller, la date,
+l'heure et l'objet du rendez-vous.
+</p>
+
+<p>
+1. Comment avez-vous choisi les créneaux des rendez-vous ?
+</p>
+
+<textarea class="reponse"
+placeholder="Expliquez votre organisation..."></textarea>
+
+<p>
+2. Quelles informations avez-vous renseignées dans Odoo
+pour chaque rendez-vous ?
+</p>
+
+<textarea class="reponse"
+placeholder="Votre réponse..."></textarea>
+
+<h2>Étape 4 – Vérifier votre travail</h2>
+
+<p>
+Vérifiez que tous les rendez-vous sont enregistrés
+et qu'aucun conseiller n'a deux rendez-vous au même moment.
+</p>
+
+<p>
+Combien de rendez-vous avez-vous organisés ?
+</p>
+
+<textarea class="reponse petite-reponse"
+placeholder="Nombre de rendez-vous..."></textarea>
+
+<p>
+Avez-vous rencontré une difficulté lors de la planification ?
+Si oui, laquelle ?
+</p>
+
+<textarea class="reponse"
+placeholder="Votre réponse..."></textarea>
+
+<div class="encadre">
+<h2>Je retiens</h2>
+
+Un calendrier partagé permet de consulter les disponibilités
+de plusieurs personnes et de coordonner les rendez-vous.
+
+Avant de confirmer un rendez-vous, il faut vérifier
+la disponibilité du conseiller et enregistrer toutes
+les informations nécessaires.
+</div>
+
+<h2>Ressources</h2>
+
+<p>
+<a href="https://odoo-1-c13442-2.educpda.fr/"
+target="_blank">
+Accéder à la plateforme Odoo
+</a>
+</p>
+
+<p>
+<a href="https://www.odoo.com/documentation/18.0/fr/applications/productivity/calendar.html"
+target="_blank">
+Découvrir le fonctionnement du calendrier Odoo
+</a>
+</p>
+
+<div class="signature">
+Les Routes de l'Exception – Mission 11
+</div>
+
+</div>
+</body>
+</html>
