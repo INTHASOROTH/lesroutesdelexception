@@ -1,0 +1,821 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jeu des définitions - Les Routes de l'Exception</title>
+
+<style>
+:root {
+    --bleu: #183b56;
+    --bleu-clair: #e8f1f8;
+    --orange: #e99b45;
+    --fond: #f4f6f8;
+    --texte: #263746;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--fond);
+    color: var(--texte);
+}
+
+/* BANNIÈRE */
+
+.banniere {
+    width: 100%;
+    display: block;
+    height: auto;
+}
+
+/* TITRE ET CONSIGNES */
+
+header {
+    background: white;
+    padding: 25px 20px;
+    text-align: center;
+    border-bottom: 4px solid var(--orange);
+}
+
+h1 {
+    color: var(--bleu);
+    font-size: 30px;
+    margin: 0 0 12px;
+}
+
+.introduction {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.consigne {
+    display: inline-block;
+    background: #fff0d9;
+    color: #70430d;
+    font-weight: bold;
+    padding: 12px 20px;
+    border-radius: 30px;
+    margin-top: 15px;
+}
+
+/* BARRE DE RECHERCHE */
+
+.recherche {
+    max-width: 700px;
+    margin: 25px auto 10px;
+    padding: 0 15px;
+}
+
+.recherche input {
+    width: 100%;
+    padding: 15px;
+    font-size: 17px;
+    border: 2px solid #cbd5df;
+    border-radius: 10px;
+}
+
+/* FILTRES */
+
+.filtres {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+}
+
+.filtres button {
+    background: white;
+    border: 2px solid var(--bleu);
+    color: var(--bleu);
+    padding: 10px 16px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.filtres button.actif,
+.filtres button:hover {
+    background: var(--bleu);
+    color: white;
+}
+
+/* COMPTEUR */
+
+.compteur {
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 10px;
+}
+
+/* GRILLE DES CARTES */
+
+.cartes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    max-width: 1250px;
+    margin: 25px auto;
+    padding: 0 25px 40px;
+}
+
+/* CARTE À JOUER */
+
+.carte {
+    min-height: 270px;
+    perspective: 1000px;
+    cursor: pointer;
+    border: none;
+    padding: 0;
+    background: transparent;
+    font-family: inherit;
+    text-align: center;
+}
+
+.carte-interieur {
+    position: relative;
+    width: 100%;
+    height: 270px;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.carte.retournee .carte-interieur {
+    transform: rotateY(180deg);
+}
+
+.face {
+    position: absolute;
+    inset: 0;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border-radius: 18px;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.12);
+}
+
+/* RECTO : QUESTION */
+
+.recto {
+    background: white;
+    border: 3px solid var(--bleu);
+}
+
+.recto::before {
+    content: "LES ROUTES DE L'EXCEPTION";
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: var(--bleu);
+}
+
+.numero {
+    color: var(--orange);
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.question {
+    font-size: 21px;
+    font-weight: bold;
+    color: var(--bleu);
+    line-height: 1.4;
+}
+
+.indication {
+    background: var(--bleu);
+    color: white;
+    padding: 10px 14px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* VERSO : RÉPONSE */
+
+.verso {
+    background: var(--bleu);
+    color: white;
+    transform: rotateY(180deg);
+    border: 3px solid var(--orange);
+}
+
+.verso .terme {
+    font-size: 18px;
+    color: #ffd18e;
+    font-weight: bold;
+}
+
+.reponse {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.verso .indication {
+    background: var(--orange);
+    color: #30200d;
+}
+
+/* PIED DE PAGE */
+
+footer {
+    background: var(--bleu);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* ACCESSIBILITÉ */
+
+.carte:focus-visible {
+    outline: 4px solid var(--orange);
+    outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    .cartes {
+        grid-template-columns: 1fr;
+        padding: 0 20px 30px;
+    }
+
+    .carte,
+    .carte-interieur {
+        height: 250px;
+        min-height: 250px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- BANNIÈRE DE L'AGENCE -->
+<img src="banniere.png"
+     alt="Les Routes de l'Exception"
+     class="banniere">
+
+<header>
+
+    <h1>🎴 Le jeu des définitions</h1>
+
+    <div class="introduction">
+        <p>
+            Tout au long de nos missions, tu as découvert de nombreux
+            termes professionnels liés à l'accueil, à la prospection,
+            à la communication et à la vente.
+        </p>
+
+        <p>
+            Teste tes connaissances et vérifie que tu maîtrises
+            le vocabulaire de notre agence !
+        </p>
+    </div>
+
+    <div class="consigne">
+        💡 Lis la question, réfléchis à la réponse,
+        puis clique sur la carte pour la retourner !
+    </div>
+
+</header>
+
+<!-- RECHERCHE -->
+<div class="recherche">
+    <input
+        type="search"
+        id="recherche"
+        placeholder="🔎 Rechercher un terme..."
+        aria-label="Rechercher une définition">
+</div>
+
+<!-- FILTRES -->
+<div class="filtres">
+
+    <button class="actif" data-categorie="tous">
+        Toutes les cartes
+    </button>
+
+    <button data-categorie="prospection">
+        Prospection
+    </button>
+
+    <button data-categorie="communication">
+        Communication
+    </button>
+
+    <button data-categorie="vente">
+        Vente
+    </button>
+
+    <button data-categorie="accueil">
+        Accueil
+    </button>
+
+    <button data-categorie="suivi">
+        Suivi client
+    </button>
+
+</div>
+
+<div class="compteur" id="compteur">
+    40 cartes à découvrir
+</div>
+
+<!-- CARTES -->
+<div class="cartes" id="cartes"></div>
+
+<footer>
+    Les Routes de l'Exception - Jeu de révision du vocabulaire professionnel
+</footer>
+
+<script>
+
+/* ===================================
+   LISTE DES DÉFINITIONS
+=================================== */
+
+const definitions = [
+
+/* PROSPECTION */
+
+{
+    terme: "Prospect",
+    categorie: "prospection",
+    question: "Qu'est-ce qu'un prospect ?",
+    reponse: "Une personne ou une entreprise susceptible de devenir cliente, mais qui n'a pas encore acheté."
+},
+
+{
+    terme: "Client",
+    categorie: "prospection",
+    question: "Qu'est-ce qu'un client ?",
+    reponse: "Une personne ou une entreprise qui achète ou utilise les produits ou services d'une entreprise."
+},
+
+{
+    terme: "Prospection",
+    categorie: "prospection",
+    question: "Qu'est-ce que la prospection commerciale ?",
+    reponse: "L'ensemble des actions réalisées pour rechercher de nouveaux clients et développer les ventes."
+},
+
+{
+    terme: "Fichier clients",
+    categorie: "prospection",
+    question: "Qu'est-ce qu'un fichier clients ?",
+    reponse: "Un ensemble organisé d'informations concernant les clients d'une entreprise."
+},
+
+{
+    terme: "Fichier prospects",
+    categorie: "prospection",
+    question: "Qu'est-ce qu'un fichier prospects ?",
+    reponse: "Un ensemble organisé d'informations sur les personnes ou entreprises susceptibles de devenir clientes."
+},
+
+{
+    terme: "Cible",
+    categorie: "prospection",
+    question: "Qu'est-ce qu'une cible commerciale ?",
+    reponse: "Le groupe de personnes ou d'entreprises que l'on souhaite toucher par une action commerciale."
+},
+
+{
+    terme: "Segmentation",
+    categorie: "prospection",
+    question: "Qu'est-ce que la segmentation ?",
+    reponse: "Le fait de diviser un marché ou une clientèle en groupes ayant des caractéristiques communes."
+},
+
+{
+    terme: "Prospection téléphonique",
+    categorie: "prospection",
+    question: "Qu'est-ce que la prospection téléphonique ?",
+    reponse: "Une action commerciale qui consiste à contacter des prospects par téléphone afin de présenter une offre ou obtenir un rendez-vous."
+},
+
+{
+    terme: "Prospection physique",
+    categorie: "prospection",
+    question: "Qu'est-ce que la prospection physique ?",
+    reponse: "Une action commerciale réalisée directement sur le terrain, par exemple en rencontrant des prospects."
+},
+
+{
+    terme: "Taux de transformation",
+    categorie: "prospection",
+    question: "Que mesure le taux de transformation ?",
+    reponse: "La proportion de prospects contactés qui deviennent des clients. Il se calcule en divisant le nombre de clients obtenus par le nombre de prospects contactés, puis en multipliant par 100."
+},
+
+/* COMMUNICATION */
+
+{
+    terme: "Communication commerciale",
+    categorie: "communication",
+    question: "Qu'est-ce que la communication commerciale ?",
+    reponse: "L'ensemble des actions qui permettent à une entreprise de faire connaître son offre, de développer ses ventes et de convaincre ses clients."
+},
+
+{
+    terme: "Communication digitale",
+    categorie: "communication",
+    question: "Qu'est-ce que la communication digitale ?",
+    reponse: "La communication réalisée grâce aux outils numériques : site internet, réseaux sociaux, courriels, etc."
+},
+
+{
+    terme: "Jeu concours",
+    categorie: "communication",
+    question: "Qu'est-ce qu'un jeu concours ?",
+    reponse: "Une opération promotionnelle qui propose aux participants de gagner un lot, selon des modalités définies."
+},
+
+{
+    terme: "Newsletter",
+    categorie: "communication",
+    question: "Qu'est-ce qu'une newsletter ?",
+    reponse: "Un message envoyé par courriel à une liste de destinataires pour les informer de nouveautés, d'offres ou d'actualités."
+},
+
+{
+    terme: "E-mailing",
+    categorie: "communication",
+    question: "Qu'est-ce que l'e-mailing ?",
+    reponse: "Une action de communication commerciale qui consiste à envoyer des courriels à un ensemble de destinataires."
+},
+
+{
+    terme: "Réseau social",
+    categorie: "communication",
+    question: "Qu'est-ce qu'un réseau social ?",
+    reponse: "Une plateforme numérique permettant aux utilisateurs de publier des contenus, d'échanger et de communiquer."
+},
+
+{
+    terme: "PLV",
+    categorie: "communication",
+    question: "Que signifie PLV ?",
+    reponse: "Publicité sur le lieu de vente. Elle regroupe les supports qui attirent l'attention des clients dans un espace de vente."
+},
+
+{
+    terme: "ILV",
+    categorie: "communication",
+    question: "Que signifie ILV ?",
+    reponse: "Information sur le lieu de vente. Elle aide les clients à s'orienter et à comprendre les produits ou services proposés."
+},
+
+{
+    terme: "Identité visuelle",
+    categorie: "communication",
+    question: "Qu'est-ce qu'une identité visuelle ?",
+    reponse: "L'ensemble des éléments graphiques qui permettent de reconnaître une entreprise : logo, couleurs, typographies, etc."
+},
+
+{
+    terme: "Catalogue commercial",
+    categorie: "communication",
+    question: "Qu'est-ce qu'un catalogue commercial ?",
+    reponse: "Un document ou un support numérique présentant les produits ou services proposés par une entreprise."
+},
+
+/* VENTE */
+
+{
+    terme: "SONCASE",
+    categorie: "vente",
+    question: "À quoi sert la méthode SONCASE ?",
+    reponse: "À identifier les motivations d'achat d'un client : Sécurité, Orgueil, Nouveauté, Confort, Argent, Sympathie et Environnement."
+},
+
+{
+    terme: "CROC",
+    categorie: "vente",
+    question: "Que signifie la méthode CROC ?",
+    reponse: "Contact, Raison de l'appel, Objectif, Conclusion. Elle permet de structurer un appel téléphonique commercial."
+},
+
+{
+    terme: "CAP",
+    categorie: "vente",
+    question: "Que signifie la méthode CAP ?",
+    reponse: "Caractéristique, Avantage, Preuve. Elle permet de présenter un produit en montrant ses bénéfices et en les justifiant."
+},
+
+{
+    terme: "CAB",
+    categorie: "vente",
+    question: "Que signifie la méthode CAB ?",
+    reponse: "Caractéristique, Avantage, Bénéfice. Elle permet de relier les caractéristiques d'une offre aux avantages qu'elle apporte et aux bénéfices pour le client."
+},
+
+{
+    terme: "Argumentaire de vente",
+    categorie: "vente",
+    question: "Qu'est-ce qu'un argumentaire de vente ?",
+    reponse: "Un ensemble d'arguments préparés pour présenter une offre et convaincre un client."
+},
+
+{
+    terme: "Objection",
+    categorie: "vente",
+    question: "Qu'est-ce qu'une objection commerciale ?",
+    reponse: "Une remarque, une question ou une hésitation exprimée par un client qui peut freiner son achat."
+},
+
+{
+    terme: "Vente additionnelle",
+    categorie: "vente",
+    question: "Qu'est-ce qu'une vente additionnelle ?",
+    reponse: "La vente d'un produit ou service complémentaire à l'achat initial du client."
+},
+
+{
+    terme: "Vente complémentaire",
+    categorie: "vente",
+    question: "Qu'est-ce qu'une vente complémentaire ?",
+    reponse: "Une vente qui consiste à proposer un produit ou service associé au produit principal."
+},
+
+{
+    terme: "Vente de substitution",
+    categorie: "vente",
+    question: "Qu'est-ce qu'une vente de substitution ?",
+    reponse: "Le fait de proposer un autre produit lorsque celui que le client souhaite acheter n'est pas disponible ou ne lui convient pas."
+},
+
+{
+    terme: "Devis",
+    categorie: "vente",
+    question: "Qu'est-ce qu'un devis ?",
+    reponse: "Un document qui présente une proposition commerciale détaillée : produits ou services, quantités, prix et conditions."
+},
+
+{
+    terme: "Besoin",
+    categorie: "vente",
+    question: "Qu'est-ce qu'un besoin client ?",
+    reponse: "Ce que le client souhaite satisfaire ou résoudre grâce à un produit ou un service."
+},
+
+{
+    terme: "Découverte des besoins",
+    categorie: "vente",
+    question: "Qu'est-ce que la découverte des besoins ?",
+    reponse: "L'étape de l'entretien de vente qui consiste à poser des questions pour comprendre les attentes, les motivations et les contraintes du client."
+},
+
+{
+    terme: "Fidélisation",
+    categorie: "vente",
+    question: "Qu'est-ce que la fidélisation ?",
+    reponse: "L'ensemble des actions qui visent à inciter les clients à revenir et à acheter de nouveau auprès de l'entreprise."
+},
+
+/* ACCUEIL */
+
+{
+    terme: "Accueil physique",
+    categorie: "accueil",
+    question: "Qu'est-ce que l'accueil physique ?",
+    reponse: "L'accueil d'une personne en face à face, dans les locaux de l'entreprise."
+},
+
+{
+    terme: "Accueil téléphonique",
+    categorie: "accueil",
+    question: "Qu'est-ce que l'accueil téléphonique ?",
+    reponse: "La prise en charge d'un appel en respectant les règles de communication et les procédures de l'entreprise."
+},
+
+{
+    terme: "Reformulation",
+    categorie: "accueil",
+    question: "Qu'est-ce que la reformulation ?",
+    reponse: "Le fait de reprendre avec ses propres mots les propos du client pour vérifier que l'on a bien compris sa demande."
+},
+
+{
+    terme: "Écoute active",
+    categorie: "accueil",
+    question: "Qu'est-ce que l'écoute active ?",
+    reponse: "Une attitude qui consiste à écouter attentivement le client, à lui poser des questions et à montrer que l'on comprend ses attentes."
+},
+
+{
+    terme: "Prise de rendez-vous",
+    categorie: "accueil",
+    question: "Qu'est-ce qu'une prise de rendez-vous ?",
+    reponse: "L'organisation d'une rencontre à une date et à une heure convenues avec le client ou le prospect."
+},
+
+/* SUIVI CLIENT */
+
+{
+    terme: "CRM",
+    categorie: "suivi",
+    question: "Que signifie CRM ?",
+    reponse: "Customer Relationship Management, ou gestion de la relation client. C'est un outil permettant de centraliser les informations et de suivre les échanges avec les clients et prospects."
+},
+
+{
+    terme: "Odoo",
+    categorie: "suivi",
+    question: "Qu'est-ce qu'Odoo ?",
+    reponse: "Un logiciel de gestion d'entreprise qui propose notamment des outils de gestion de la relation client, de ventes, de facturation et de suivi des activités."
+},
+
+{
+    terme: "Satisfaction client",
+    categorie: "suivi",
+    question: "Qu'est-ce que la satisfaction client ?",
+    reponse: "Le degré auquel un produit ou un service répond aux attentes du client."
+},
+
+{
+    terme: "Questionnaire de satisfaction",
+    categorie: "suivi",
+    question: "À quoi sert un questionnaire de satisfaction ?",
+    reponse: "À recueillir l'avis des clients afin de mesurer leur satisfaction et d'améliorer les produits ou services."
+},
+
+{
+    terme: "Réclamation",
+    categorie: "suivi",
+    question: "Qu'est-ce qu'une réclamation client ?",
+    reponse: "Une expression d'insatisfaction d'un client concernant un produit, un service ou une prestation."
+},
+
+{
+    terme: "SAV",
+    categorie: "suivi",
+    question: "Que signifie SAV ?",
+    reponse: "Service après-vente. Il accompagne le client après l'achat, notamment en cas de problème, de réparation ou de demande d'assistance."
+},
+
+{
+    terme: "RGPD",
+    categorie: "suivi",
+    question: "Que signifie RGPD ?",
+    reponse: "Règlement général sur la protection des données. Il encadre le traitement des données personnelles et protège les droits des personnes."
+}
+
+];
+
+/* ===================================
+   AFFICHAGE DES CARTES
+=================================== */
+
+const zoneCartes = document.getElementById("cartes");
+const compteur = document.getElementById("compteur");
+const recherche = document.getElementById("recherche");
+
+let categorieActive = "tous";
+
+function afficherCartes() {
+
+    const rechercheTexte = recherche.value.toLowerCase();
+
+    const resultats = definitions.filter(definition => {
+
+        const correspondCategorie =
+            categorieActive === "tous" ||
+            definition.categorie === categorieActive;
+
+        const correspondRecherche =
+            definition.terme.toLowerCase().includes(rechercheTexte) ||
+            definition.question.toLowerCase().includes(rechercheTexte) ||
+            definition.reponse.toLowerCase().includes(rechercheTexte);
+
+        return correspondCategorie && correspondRecherche;
+
+    });
+
+    zoneCartes.innerHTML = "";
+
+    resultats.forEach((definition, index) => {
+
+        const carte = document.createElement("button");
+
+        carte.className = "carte";
+        carte.type = "button";
+        carte.setAttribute("aria-label",
+            definition.terme + ". Cliquer pour afficher la définition.");
+
+        carte.innerHTML = `
+
+            <div class="carte-interieur">
+
+                <div class="face recto">
+
+                    <div class="numero">
+                        CARTE ${definitions.indexOf(definition) + 1}
+                    </div>
+
+                    <div class="question">
+                        ${definition.question}
+                    </div>
+
+                    <div class="indication">
+                        👆 Clique pour retourner la carte
+                    </div>
+
+                </div>
+
+                <div class="face verso">
+
+                    <div class="terme">
+                        ${definition.terme}
+                    </div>
+
+                    <div class="reponse">
+                        ${definition.reponse}
+                    </div>
+
+                    <div class="indication">
+                        ↩ Clique pour revenir à la question
+                    </div>
+
+                </div>
+
+            </div>
+
+        `;
+
+        carte.addEventListener("click", () => {
+
+            carte.classList.toggle("retournee");
+
+        });
+
+        zoneCartes.appendChild(carte);
+
+    });
+
+    compteur.textContent =
+        resultats.length + " carte(s) à découvrir";
+
+    if (resultats.length === 0) {
+
+        zoneCartes.innerHTML =
+            "<p>Aucune carte ne correspond à ta recherche.</p>";
+
+    }
+
+}
+
+/* ===================================
+   FILTRES
+=================================== */
+
+document.querySelectorAll(".filtres button").forEach(bouton => {
+
+    bouton.addEventListener("click", () => {
+
+        document.querySelectorAll(".filtres button")
+            .forEach(b => b.classList.remove("actif"));
+
+        bouton.classList.add("actif");
+
+        categorieActive = bouton.dataset.categorie;
+
+        afficherCartes();
+
+    });
+
+});
+
+/* ===================================
+   RECHERCHE
+=================================== */
+
+recherche.addEventListener("input", afficherCartes);
+
+/* AFFICHAGE INITIAL */
+
+afficherCartes();
+
+</script>
+
+</body>
+</html>
