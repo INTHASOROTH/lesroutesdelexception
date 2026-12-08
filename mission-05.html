@@ -12,12 +12,9 @@
   --creme: #fff8e9;
   --texte: #28364a;
   --blanc: #ffffff;
-  --gris: #e8edf3;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
   margin: 0;
@@ -43,15 +40,13 @@ body {
   height: auto;
 }
 
-.contenu {
-  padding: 30px;
-}
+.contenu { padding: 30px; }
 
 h1 {
   margin-top: 0;
   color: var(--bleu);
-  font-size: 2rem;
   text-align: center;
+  font-size: 2rem;
 }
 
 h2 {
@@ -64,54 +59,53 @@ h2 {
   font-size: 1.25rem;
 }
 
-h3 {
-  color: var(--bleu);
-  margin-bottom: 8px;
-}
+h3 { color: var(--bleu); }
 
-.intro {
+.intro, .encadre, .rendre {
+  margin: 18px 0;
   padding: 18px;
   background: var(--creme);
   border-radius: 8px;
 }
 
-.encadre {
-  margin: 18px 0;
-  padding: 16px;
-  border: 2px solid var(--or);
-  border-radius: 8px;
-  background: #fffdf7;
-}
+.encadre { border: 2px solid var(--or); }
 
 .question {
-  margin: 18px 0;
+  margin: 20px 0;
   font-weight: bold;
 }
 
 .reponse {
   display: block;
   width: 100%;
-  min-height: 75px;
+  min-height: 90px;
   margin-top: 8px;
-  padding: 10px;
-  border: 1px solid #aeb8c5;
+  padding: 12px;
+  border: 1px solid #9aa8b8;
   border-radius: 6px;
   font: inherit;
+  font-weight: normal;
   resize: vertical;
 }
 
-.reponse.courte {
-  min-height: 48px;
-}
+.reponse.courte { min-height: 48px; }
 
 a {
   color: #155e9b;
   font-weight: bold;
 }
 
-.etapes li {
-  margin-bottom: 10px;
+.lien-bouton {
+  display: inline-block;
+  margin: 8px 0;
+  padding: 10px 16px;
+  color: white;
+  background: var(--bleu);
+  border-radius: 6px;
+  text-decoration: none;
 }
+
+.lien-bouton:hover { background: #1b426f; }
 
 .exemple {
   padding: 22px;
@@ -120,66 +114,27 @@ a {
   border-radius: 10px;
 }
 
-.exemple h3 {
-  margin-top: 0;
-}
-
-.bouton-lien {
-  display: inline-block;
-  margin: 8px 0;
-  padding: 10px 16px;
-  color: var(--blanc);
-  background: var(--bleu);
-  border-radius: 6px;
-  text-decoration: none;
-}
-
-.bouton-lien:hover {
-  background: #1b426f;
-}
-
-.rendre {
-  padding: 18px;
-  background: #eef3f8;
-  border-radius: 8px;
-}
+.exemple h3 { margin-top: 0; }
 
 footer {
   margin-top: 30px;
   padding-top: 16px;
-  border-top: 2px solid var(--gris);
+  border-top: 2px solid #e8edf3;
   color: #5a6675;
-  font-size: 0.9rem;
   text-align: center;
+  font-size: 0.9rem;
 }
 
 @media (max-width: 600px) {
-  body {
-    padding: 8px;
-  }
-
-  .contenu {
-    padding: 18px;
-  }
-
-  h1 {
-    font-size: 1.5rem;
-  }
+  body { padding: 8px; }
+  .contenu { padding: 18px; }
+  h1 { font-size: 1.5rem; }
 }
 
 @media print {
-  body {
-    padding: 0;
-    background: white;
-  }
-
-  .page {
-    box-shadow: none;
-  }
-
-  .reponse {
-    border: 1px solid #777;
-  }
+  body { padding: 0; background: white; }
+  .page { box-shadow: none; }
+  .reponse { border: 1px solid #777; }
 }
 </style>
 </head>
@@ -187,7 +142,7 @@ footer {
 <body>
 <div class="page">
 
-  <img class="banniere" src="banniere.png" alt="Les Routes de l'Exception">
+  <img class="banniere" src="banniere.png" alt="Bannière Les Routes de l'Exception">
 
   <main class="contenu">
 
@@ -241,29 +196,30 @@ footer {
     <h2>2. Découvrir comment créer une newsletter sur Odoo</h2>
 
     <p>
-      Connectez-vous à votre compte Odoo :
-      <a href="https://odoo-1-c13442-2.educpda.fr/" target="_blank" rel="noopener">
-        accéder à Odoo
-      </a>.
+      Connectez-vous à votre compte Odoo en cliquant sur le lien ci-dessous :
+    </p>
+    <p>
+      <a class="lien-bouton"
+         href="https://odoo-1-c13442-2.educpda.fr/"
+         target="_blank" rel="noopener">
+        Accéder à Odoo
+      </a>
     </p>
 
     <h3>Étape 1 — Accéder à l'application</h3>
-    <ol class="etapes">
+    <ol>
       <li>Depuis la page d'accueil d'Odoo, recherchez l'application <strong>Email Marketing</strong> ou <strong>Marketing par e-mail</strong>.</li>
       <li>Cliquez sur l'application.</li>
       <li>Cliquez sur <strong>Nouveau</strong> pour créer une campagne.</li>
     </ol>
-
-    <p>
-      Si vous ne trouvez pas cette application, demandez de l'aide à votre professeur.
-    </p>
+    <p>Si vous ne trouvez pas cette application, demandez de l'aide à votre professeur.</p>
 
     <h3>Étape 2 — Préparer votre campagne</h3>
     <p>Complétez les informations de votre campagne.</p>
 
     <div class="question">
       Nom de la campagne :
-      <textarea class="reponse courte" placeholder="Exemple : Newsletter — Vacances en famille"></textarea>
+      <textarea class="reponse courte" placeholder="Votre réponse..."></textarea>
     </div>
 
     <div class="question">
@@ -367,9 +323,7 @@ footer {
       <p><em>Offre fictive, valable selon les conditions de l'offre.</em></p>
 
       <h3>PRÊTS À PARTIR ?</h3>
-      <p>
-        N'attendez plus pour organiser vos prochaines vacances !
-      </p>
+      <p>N'attendez plus pour organiser vos prochaines vacances !</p>
 
       <p><strong>DÉCOUVRIR NOS OFFRES</strong></p>
 
@@ -431,9 +385,7 @@ footer {
       <li>Concevoir un support de communication adapté à une cible.</li>
     </ul>
 
-    <footer>
-      Les Routes de l'Exception — Mission 5
-    </footer>
+    <footer>Les Routes de l'Exception — Mission 5</footer>
 
   </main>
 </div>
