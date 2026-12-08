@@ -1,146 +1,566 @@
 
-# Mission 2 – Détecter les tendances du marché
-
-## Contexte professionnel
-
-Le marché du tourisme évolue constamment. Les habitudes et les attentes des voyageurs changent.
-
-Notre agence souhaite mieux connaître les nouvelles tendances du tourisme afin d'adapter son offre aux attentes de ses clients.
-
-## Votre mission
-
-Vous êtes chargé(e) d'étudier les tendances actuelles du marché du tourisme et de vérifier si notre agence propose des offres adaptées.
-
-Vous devrez ensuite formuler une proposition d'amélioration de notre offre commerciale.
-
----
-
-## Étape 1 – Découvrir notre agence
-
-Connectez-vous au site Internet de notre agence sur Odoo à l'aide de vos identifiants personnels.
-
-Consultez les différentes rubriques du site et identifiez les destinations et les types de séjours proposés.
-
-**1. Quelles sont les principales destinations proposées par notre agence ?**
-
-Réponse :
-
-À compléter ici.
-
-**2. Quels types de séjours ou d'activités sont proposés ?**
-
-Réponse :
-
-À compléter ici.
-
----
-
-## Étape 2 – Rechercher les tendances du marché
-
-Effectuez des recherches sur Internet afin d'identifier les nouvelles tendances du tourisme.
-
-Vous pouvez notamment rechercher des informations sur :
-
-- Le tourisme responsable et écologique.
-- Les séjours insolites.
-- Le tourisme de proximité.
-- Les voyages bien-être.
-- Les séjours personnalisés.
-
-**Tendance n° 1**
-
-Nom de la tendance :
-
-À compléter ici.
-
-Information trouvée sur Internet :
-
-À compléter ici.
-
-Source utilisée (nom du site et lien) :
-
-À compléter ici.
-
-**Tendance n° 2**
-
-Nom de la tendance :
-
-À compléter ici.
-
-Information trouvée sur Internet :
-
-À compléter ici.
-
-Source utilisée (nom du site et lien) :
-
-À compléter ici.
-
-**Tendance n° 3**
-
-Nom de la tendance :
-
-À compléter ici.
-
-Information trouvée sur Internet :
-
-À compléter ici.
-
-Source utilisée (nom du site et lien) :
-
-À compléter ici.
-
----
-
-## Étape 3 – Comparer avec l'offre de notre agence
-
-Pour chaque tendance identifiée, vérifiez si notre agence propose déjà une offre correspondante sur son site Internet.
-
-| Tendance identifiée | Offre correspondante sur Odoo | Oui / Non |
-|---|---|---|
-| Tendance n° 1 | À compléter | À compléter |
-| Tendance n° 2 | À compléter | À compléter |
-| Tendance n° 3 | À compléter | À compléter |
-
----
-
-## Étape 4 – Proposer une amélioration
-
-Choisissez une tendance qui pourrait intéresser les clients de notre agence.
-
-**1. Quelle tendance avez-vous choisie ?**
-
-Réponse :
-
-À compléter ici.
-
-**2. Pourquoi cette tendance peut-elle intéresser les clients ?**
-
-Réponse :
-
-À compléter ici.
-
-**3. Notre agence propose-t-elle déjà une offre correspondante ?**
-
-Réponse :
-
-À compléter ici.
-
-**4. Quelle nouvelle offre ou amélioration pourriez-vous proposer ?**
-
-Réponse :
-
-À compléter ici.
-
-**5. Justifiez votre proposition à l'aide de vos recherches.**
-
-Réponse :
-
-À compléter ici.
-
----
-
-## Travail terminé
-
-Vérifiez que toutes les questions sont complétées et que les sources de vos recherches sont indiquées.
-
-Enregistrez votre travail sur GitHub selon les consignes de votre professeur.
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mission 2 - Les Routes de l'Exception</title>
+
+<style>
+:root {
+  --bleu: #102b50;
+  --or: #dca629;
+  --creme: #fff8e9;
+  --texte: #28364a;
+  --blanc: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--creme);
+  color: var(--texte);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+.banniere {
+  display: block;
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+}
+
+header {
+  background: var(--bleu);
+  color: white;
+  text-align: center;
+  padding: 18px;
+  border-bottom: 5px solid var(--or);
+}
+
+header p {
+  margin: 0;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+main {
+  max-width: 950px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  color: var(--bleu);
+  font-size: clamp(28px, 5vw, 42px);
+  line-height: 1.2;
+}
+
+h2 {
+  color: var(--bleu);
+  border-bottom: 2px solid var(--or);
+  padding-bottom: 8px;
+}
+
+h3 {
+  color: var(--bleu);
+}
+
+.intro {
+  font-size: 18px;
+}
+
+.carte {
+  background: var(--blanc);
+  border: 1px solid #e8dfce;
+  border-radius: 14px;
+  padding: 25px;
+  margin: 25px 0;
+  box-shadow: 0 4px 12px rgba(16,43,80,0.06);
+}
+
+.numero {
+  color: #9a6b00;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.contexte {
+  background: var(--bleu);
+  color: white;
+  padding: 20px 24px;
+  border-radius: 12px;
+  margin: 25px 0;
+}
+
+.contexte strong {
+  color: var(--or);
+}
+
+.note {
+  background: #fff3d3;
+  border-left: 5px solid var(--or);
+  padding: 15px;
+  border-radius: 7px;
+  margin: 20px 0;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 20px;
+  color: var(--bleu);
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #b9c1cb;
+  border-radius: 7px;
+  font: inherit;
+  background: white;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+textarea.longue {
+  min-height: 130px;
+}
+
+.ressources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.lien {
+  display: inline-block;
+  background: var(--bleu);
+  color: white;
+  padding: 12px 18px;
+  border-radius: 25px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.lien:hover {
+  background: #244b7b;
+}
+
+.lien-or {
+  background: #9a6b00;
+}
+
+.lien-or:hover {
+  background: #795300;
+}
+
+.tableau {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+.tableau th,
+.tableau td {
+  border: 1px solid #b9c1cb;
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.tableau th {
+  background: var(--bleu);
+  color: white;
+}
+
+.tableau textarea {
+  min-width: 120px;
+  min-height: 80px;
+}
+
+button {
+  display: inline-block;
+  background: var(--bleu);
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 8px 5px 8px 0;
+}
+
+button:hover {
+  background: #244b7b;
+}
+
+.bouton-or {
+  background: #9a6b00;
+}
+
+footer {
+  background: var(--bleu);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  main {
+    margin: 20px auto;
+    padding: 0 14px;
+  }
+
+  .carte {
+    padding: 18px;
+  }
+
+  .tableau {
+    font-size: 14px;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  button, .ressources, .lien {
+    display: none;
+  }
+
+  .carte {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<img src="banniere.png"
+     alt="Les Routes de l'Exception, agence de voyages"
+     class="banniere">
+
+<header>
+  <p>AGENCE DE VOYAGES • BAC PRO MCV OPTION B</p>
+</header>
+
+<main>
+
+<div class="numero">Mission 02 • Étude du marché</div>
+
+<h1>Détecter les tendances du marché</h1>
+
+<div class="contexte">
+  <strong>Contexte professionnel</strong>
+  <p>
+  Le marché du tourisme évolue constamment. Les habitudes et les attentes
+  des voyageurs changent. Notre agence souhaite mieux connaître les
+  nouvelles tendances du tourisme afin d'adapter son offre aux attentes
+  de ses clients.
+  </p>
+
+  <strong>Votre mission</strong>
+  <p>
+  Vous êtes chargé(e) d'étudier les tendances actuelles du marché du
+  tourisme et de vérifier si notre agence propose des offres adaptées.
+  Vous devrez ensuite formuler une proposition d'amélioration de
+  notre offre commerciale.
+  </p>
+</div>
+
+<form id="mission">
+
+<section class="carte">
+<h2>Étape 1 – Découvrir notre agence</h2>
+
+<p>
+Connectez-vous au site Internet de notre agence sur Odoo à l'aide de
+vos identifiants personnels. Consultez les différentes rubriques du
+site et identifiez les destinations et les types de séjours proposés.
+</p>
+
+<div class="ressources">
+  <a class="lien"
+     href="https://odoo-1-c13442-2.educpda.fr/"
+     target="_blank"
+     rel="noopener">
+    Accéder au site de l'agence sur Odoo
+  </a>
+</div>
+
+<label for="destinations">
+1. Quelles sont les principales destinations proposées par notre agence ?
+</label>
+<textarea id="destinations" placeholder="Indiquez les destinations observées sur Odoo..."></textarea>
+
+<label for="sejours">
+2. Quels types de séjours ou d'activités sont proposés ?
+</label>
+<textarea id="sejours" placeholder="Décrivez les séjours et activités proposés..."></textarea>
+</section>
+
+<section class="carte">
+<h2>Étape 2 – Rechercher les tendances du marché</h2>
+
+<p>
+Effectuez des recherches sur Internet afin d'identifier les nouvelles
+tendances du tourisme.
+</p>
+
+<div class="note">
+<strong>Quelques pistes de recherche :</strong>
+<ul>
+  <li>Le tourisme responsable et écologique.</li>
+  <li>Les séjours insolites.</li>
+  <li>Le tourisme de proximité.</li>
+  <li>Les voyages bien-être.</li>
+  <li>Les séjours personnalisés.</li>
+</ul>
+</div>
+
+<h3>Quelques ressources pour commencer</h3>
+
+<div class="ressources">
+  <a class="lien" href="https://www.atout-france.fr/"
+     target="_blank" rel="noopener">
+    Atout France
+  </a>
+
+  <a class="lien" href="https://www.france.fr/"
+     target="_blank" rel="noopener">
+    France.fr
+  </a>
+
+  <a class="lien" href="https://www.ademe.fr/"
+     target="_blank" rel="noopener">
+    ADEME
+  </a>
+</div>
+
+<p>
+Vous pouvez également utiliser un moteur de recherche pour trouver
+des articles récents. Pensez à noter les sources de vos informations.
+</p>
+
+<h3>Tendance n° 1</h3>
+
+<label for="tendance1">Nom de la tendance</label>
+<input id="tendance1" type="text" placeholder="Exemple : tourisme responsable">
+
+<label for="info1">Information trouvée sur Internet</label>
+<textarea id="info1" placeholder="Expliquez ce que vous avez découvert..."></textarea>
+
+<label for="source1">Source utilisée (nom du site et lien)</label>
+<input id="source1" type="text" placeholder="Nom du site et adresse de la page">
+
+<h3>Tendance n° 2</h3>
+
+<label for="tendance2">Nom de la tendance</label>
+<input id="tendance2" type="text" placeholder="Indiquez une autre tendance">
+
+<label for="info2">Information trouvée sur Internet</label>
+<textarea id="info2" placeholder="Expliquez ce que vous avez découvert..."></textarea>
+
+<label for="source2">Source utilisée (nom du site et lien)</label>
+<input id="source2" type="text" placeholder="Nom du site et adresse de la page">
+
+<h3>Tendance n° 3</h3>
+
+<label for="tendance3">Nom de la tendance</label>
+<input id="tendance3" type="text" placeholder="Indiquez une troisième tendance">
+
+<label for="info3">Information trouvée sur Internet</label>
+<textarea id="info3" placeholder="Expliquez ce que vous avez découvert..."></textarea>
+
+<label for="source3">Source utilisée (nom du site et lien)</label>
+<input id="source3" type="text" placeholder="Nom du site et adresse de la page">
+
+</section>
+
+<section class="carte">
+<h2>Étape 3 – Comparer avec l'offre de notre agence</h2>
+
+<p>
+Pour chaque tendance identifiée, vérifiez si notre agence propose
+déjà une offre correspondante sur son site Internet.
+</p>
+
+<div class="ressources">
+  <a class="lien"
+     href="https://odoo-1-c13442-2.educpda.fr/"
+     target="_blank"
+     rel="noopener">
+    Consulter les offres de l'agence sur Odoo
+  </a>
+</div>
+
+<table class="tableau">
+<thead>
+<tr>
+  <th>Tendance identifiée</th>
+  <th>Offre correspondante sur Odoo</th>
+  <th>Oui / Non</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+  <td><input id="comp_tendance1" type="text" placeholder="Tendance n° 1"></td>
+  <td><textarea id="comp_offre1" placeholder="Offre repérée ou aucune offre..."></textarea></td>
+  <td>
+    <select id="comp_oui1">
+      <option value="">Choisir</option>
+      <option>Oui</option>
+      <option>Non</option>
+    </select>
+  </td>
+</tr>
+
+<tr>
+  <td><input id="comp_tendance2" type="text" placeholder="Tendance n° 2"></td>
+  <td><textarea id="comp_offre2" placeholder="Offre repérée ou aucune offre..."></textarea></td>
+  <td>
+    <select id="comp_oui2">
+      <option value="">Choisir</option>
+      <option>Oui</option>
+      <option>Non</option>
+    </select>
+  </td>
+</tr>
+
+<tr>
+  <td><input id="comp_tendance3" type="text" placeholder="Tendance n° 3"></td>
+  <td><textarea id="comp_offre3" placeholder="Offre repérée ou aucune offre..."></textarea></td>
+  <td>
+    <select id="comp_oui3">
+      <option value="">Choisir</option>
+      <option>Oui</option>
+      <option>Non</option>
+    </select>
+  </td>
+</tr>
+</tbody>
+</table>
+
+</section>
+
+<section class="carte">
+<h2>Étape 4 – Proposer une amélioration</h2>
+
+<p>
+Choisissez une tendance qui pourrait intéresser les clients
+de notre agence.
+</p>
+
+<label for="choix">
+1. Quelle tendance avez-vous choisie ?
+</label>
+<textarea id="choix" placeholder="Indiquez la tendance retenue..."></textarea>
+
+<label for="interet">
+2. Pourquoi cette tendance peut-elle intéresser les clients ?
+</label>
+<textarea id="interet" placeholder="Expliquez les attentes des clients concernés..."></textarea>
+
+<label for="offreexistante">
+3. Notre agence propose-t-elle déjà une offre correspondante ?
+</label>
+<textarea id="offreexistante" placeholder="Appuyez-vous sur votre comparaison avec Odoo..."></textarea>
+
+<label for="amelioration">
+4. Quelle nouvelle offre ou amélioration pourriez-vous proposer ?
+</label>
+<textarea class="longue" id="amelioration" placeholder="Décrivez votre proposition : destination, séjour, activités, services..."></textarea>
+
+<label for="justification">
+5. Justifiez votre proposition à l'aide de vos recherches.
+</label>
+<textarea class="longue" id="justification" placeholder="Utilisez les informations recueillies et vos sources pour justifier votre choix..."></textarea>
+
+</section>
+
+</form>
+
+<section class="carte">
+<h2>Votre travail est terminé ?</h2>
+
+<p>
+Vérifiez que toutes les questions sont complétées et que les sources
+de vos recherches sont indiquées.
+</p>
+
+<button type="button" onclick="telecharger()">
+Télécharger mes réponses
+</button>
+
+<button type="button" class="bouton-or" onclick="window.print()">
+Imprimer / Enregistrer en PDF
+</button>
+
+<p id="message" aria-live="polite"></p>
+
+<div class="note">
+<strong>À déposer :</strong><br>
+Votre fiche complétée selon les consignes de votre professeur.
+</div>
+</section>
+
+</main>
+
+<footer>
+Les Routes de l'Exception • Votre aventure professionnelle commence ici
+</footer>
+
+<script>
+function telecharger() {
+  const champs = document.querySelectorAll(
+    "#mission input, #mission textarea, #mission select"
+  );
+
+  let contenu = "LES ROUTES DE L'EXCEPTION\nMISSION 2 – TENDANCES DU MARCHE\n\n";
+
+  champs.forEach(champ => {
+    const label = document.querySelector('label[for="' + champ.id + '"]');
+    const titre = label ? label.innerText : champ.id;
+
+    contenu += titre + "\n";
+    contenu += (champ.value.trim() || "Non renseigné") + "\n\n";
+  });
+
+  const fichier = new Blob([contenu], {
+    type: "text/plain;charset=utf-8"
+  });
+
+  const url = URL.createObjectURL(fichier);
+  const lien = document.createElement("a");
+
+  lien.href = url;
+  lien.download = "mission-02-reponses.txt";
+  lien.click();
+
+  URL.revokeObjectURL(url);
+
+  document.getElementById("message").textContent =
+    "Votre fichier de réponses a été téléchargé. Pensez à le déposer selon les consignes de votre professeur.";
+}
+</script>
+
+</body>
+</html>
