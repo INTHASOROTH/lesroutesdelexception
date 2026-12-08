@@ -1,0 +1,547 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mission 9 - Les Routes de l'Exception</title>
+
+<style>
+:root {
+  --bleu: #102b50;
+  --or: #dca629;
+  --creme: #fff8e9;
+  --texte: #28364a;
+  --blanc: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--creme);
+  color: var(--texte);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--bleu);
+  text-align: center;
+  padding: 20px;
+}
+
+.banniere {
+  display: block;
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  margin: auto;
+  border-radius: 8px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+h1, h2, h3 {
+  color: var(--bleu);
+}
+
+h1 {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.sous-titre {
+  text-align: center;
+  font-weight: bold;
+  color: var(--or);
+  font-size: 18px;
+}
+
+.mission {
+  background: var(--bleu);
+  color: var(--blanc);
+  padding: 25px;
+  border-radius: 12px;
+  margin: 25px 0;
+}
+
+.mission h2 {
+  color: var(--or);
+  margin-top: 0;
+}
+
+.encadre {
+  background: var(--blanc);
+  border-left: 6px solid var(--or);
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+.etape {
+  background: var(--blanc);
+  padding: 20px;
+  margin: 25px 0;
+  border-radius: 10px;
+  border: 1px solid #e4d8c3;
+}
+
+.etape h2 {
+  border-bottom: 2px solid var(--or);
+  padding-bottom: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+  background: var(--blanc);
+}
+
+th {
+  background: var(--bleu);
+  color: var(--blanc);
+  padding: 12px;
+}
+
+td {
+  border: 1px solid #d5d5d5;
+  padding: 12px;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background: #f5f0e6;
+}
+
+.calcul {
+  background: #fff8e9;
+  border: 1px dashed var(--or);
+  padding: 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+.reponse {
+  display: block;
+  width: 100%;
+  min-height: 80px;
+  border: 1px solid #aeb8c5;
+  border-radius: 6px;
+  background: #fff;
+  margin: 10px 0 20px;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+
+.reponse.courte {
+  min-height: 45px;
+}
+
+.liens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.liens a {
+  display: inline-block;
+  background: var(--bleu);
+  color: var(--blanc);
+  padding: 12px 18px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.liens a:hover {
+  background: #244b78;
+}
+
+footer {
+  background: var(--bleu);
+  color: var(--blanc);
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .liens {
+    display: none;
+  }
+
+  main {
+    margin: 0;
+  }
+
+  .reponse {
+    border: 1px solid #777;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="banniere.png"
+       alt="Les Routes de l'Exception"
+       class="banniere">
+</header>
+
+<main>
+
+<h1>MISSION 9</h1>
+<p class="sous-titre">Mesurer les résultats de notre prospection</p>
+
+<div class="mission">
+  <h2>Ta mission</h2>
+
+  <p>
+    Tu as participé à une action de prospection pour développer
+    la clientèle des Routes de l'Exception.
+  </p>
+
+  <p>
+    Maintenant, il faut mesurer les résultats de cette action
+    pour savoir si elle a été efficace.
+  </p>
+
+  <p>
+    Tu vas analyser les chiffres, réaliser des calculs commerciaux
+    et proposer des pistes d'amélioration.
+  </p>
+</div>
+
+<div class="encadre">
+  <h2>Les objectifs de la mission</h2>
+
+  <ul>
+    <li>Analyser les résultats d'une action de prospection.</li>
+    <li>Calculer des taux de transformation.</li>
+    <li>Mesurer l'efficacité commerciale.</li>
+    <li>Proposer des améliorations pour les prochaines actions.</li>
+  </ul>
+</div>
+
+<div class="etape">
+  <h2>Étape 1 – Découvrir les résultats de notre prospection</h2>
+
+  <p>
+    Les Routes de l'Exception a réalisé une campagne de prospection
+    auprès de nouveaux clients potentiels.
+  </p>
+
+  <p>
+    Voici les résultats obtenus :
+  </p>
+
+  <table>
+    <tr>
+      <th>Indicateurs</th>
+      <th>Résultats</th>
+    </tr>
+    <tr>
+      <td>Prospects contactés</td>
+      <td>80</td>
+    </tr>
+    <tr>
+      <td>Prospects intéressés</td>
+      <td>24</td>
+    </tr>
+    <tr>
+      <td>Rendez-vous obtenus</td>
+      <td>12</td>
+    </tr>
+    <tr>
+      <td>Devis réalisés</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>Ventes réalisées</td>
+      <td>5</td>
+    </tr>
+  </table>
+
+  <h3>1. Combien de prospects ont été contactés ?</h3>
+  <textarea class="reponse courte"></textarea>
+
+  <h3>2. Combien de ventes ont été réalisées ?</h3>
+  <textarea class="reponse courte"></textarea>
+
+  <h3>3. Que remarques-tu en observant les résultats ?</h3>
+  <textarea class="reponse"></textarea>
+</div>
+
+<div class="etape">
+  <h2>Étape 2 – Calculer les taux de transformation</h2>
+
+  <p>
+    Un taux de transformation permet de mesurer la proportion
+    de personnes qui passent d'une étape à une autre.
+  </p>
+
+  <div class="calcul">
+    <strong>La formule à retenir :</strong>
+
+    <p>
+      Taux de transformation =
+      (Nombre de personnes ayant réalisé l'action ÷
+      Nombre de personnes au départ) × 100
+    </p>
+
+    <p>
+      Exemple : si 10 prospects sur 50 réalisent un achat :
+    </p>
+
+    <p>
+      (10 ÷ 50) × 100 = 20 %
+    </p>
+
+    <p>
+      Cela signifie que 20 % des prospects ont acheté.
+    </p>
+  </div>
+
+  <h3>Calcul n°1 – Le taux de prise de contact positive</h3>
+
+  <p>
+    Il permet de savoir quelle proportion des prospects contactés
+    s'est montrée intéressée.
+  </p>
+
+  <div class="calcul">
+    <strong>Calcul :</strong>
+
+    <p>
+      (Prospects intéressés ÷ Prospects contactés) × 100
+    </p>
+
+    <p>
+      (24 ÷ 80) × 100 = ?
+    </p>
+  </div>
+
+  <p>Réalise le calcul et indique ton résultat :</p>
+  <textarea class="reponse courte"></textarea>
+
+  <h3>Calcul n°2 – Le taux de transformation des rendez-vous</h3>
+
+  <p>
+    Il permet de connaître la proportion de prospects intéressés
+    qui acceptent un rendez-vous.
+  </p>
+
+  <div class="calcul">
+    <strong>Calcul :</strong>
+
+    <p>
+      (Rendez-vous obtenus ÷ Prospects intéressés) × 100
+    </p>
+
+    <p>
+      (12 ÷ 24) × 100 = ?
+    </p>
+  </div>
+
+  <p>Réalise le calcul et indique ton résultat :</p>
+  <textarea class="reponse courte"></textarea>
+
+  <h3>Calcul n°3 – Le taux de transformation en ventes</h3>
+
+  <p>
+    Il permet de mesurer la proportion de prospects contactés
+    qui sont finalement devenus clients.
+  </p>
+
+  <div class="calcul">
+    <strong>Calcul :</strong>
+
+    <p>
+      (Ventes réalisées ÷ Prospects contactés) × 100
+    </p>
+
+    <p>
+      (5 ÷ 80) × 100 = ?
+    </p>
+  </div>
+
+  <p>Réalise le calcul et indique ton résultat :</p>
+  <textarea class="reponse courte"></textarea>
+
+  <h3>4. Quel est le taux de transformation le plus élevé ?</h3>
+  <textarea class="reponse"></textarea>
+
+  <h3>5. À ton avis, pourquoi tous les prospects contactés ne deviennent-ils pas clients ?</h3>
+  <textarea class="reponse"></textarea>
+</div>
+
+<div class="etape">
+  <h2>Étape 3 – Mesurer le chiffre d'affaires généré</h2>
+
+  <p>
+    Les cinq ventes réalisées ont généré un chiffre d'affaires
+    total de 7 500 € HT.
+  </p>
+
+  <div class="calcul">
+    <strong>La formule à retenir :</strong>
+
+    <p>
+      Chiffre d'affaires = Quantités vendues × Prix de vente unitaire
+    </p>
+
+    <p>
+      Dans cette situation, le chiffre d'affaires total est déjà connu.
+      Il s'agit de 7 500 € HT.
+    </p>
+  </div>
+
+  <h3>1. Quel est le chiffre d'affaires total réalisé ?</h3>
+  <textarea class="reponse courte"></textarea>
+
+  <h3>2. Quel est le chiffre d'affaires moyen par vente ?</h3>
+
+  <p>
+    Pour obtenir le chiffre d'affaires moyen, il faut diviser
+    le chiffre d'affaires total par le nombre de ventes réalisées.
+  </p>
+
+  <div class="calcul">
+    <strong>Calcul :</strong>
+
+    <p>
+      Chiffre d'affaires moyen =
+      Chiffre d'affaires total ÷ Nombre de ventes
+    </p>
+
+    <p>
+      7 500 ÷ 5 = ?
+    </p>
+  </div>
+
+  <p>Réalise le calcul :</p>
+  <textarea class="reponse courte"></textarea>
+
+  <h3>3. Pourquoi est-il intéressant de connaître le chiffre d'affaires moyen par vente ?</h3>
+  <textarea class="reponse"></textarea>
+</div>
+
+<div class="etape">
+  <h2>Étape 4 – Évaluer la rentabilité de la prospection</h2>
+
+  <p>
+    La campagne de prospection a nécessité un budget total de 1 200 €.
+    Ce budget comprend les frais de communication, les déplacements
+    et les autres dépenses liées à l'action.
+  </p>
+
+  <div class="calcul">
+    <strong>La formule à retenir :</strong>
+
+    <p>
+      Résultat de l'action =
+      Chiffre d'affaires généré − Coût de la prospection
+    </p>
+
+    <p>
+      Attention : ce calcul permet de comparer le chiffre d'affaires
+      au coût de la prospection. Il ne correspond pas au bénéfice
+      de l'entreprise.
+    </p>
+  </div>
+
+  <h3>1. Calcule le résultat de cette action de prospection.</h3>
+
+  <div class="calcul">
+    7 500 − 1 200 = ?
+  </div>
+
+  <textarea class="reponse courte"></textarea>
+
+  <h3>2. La campagne a-t-elle généré un chiffre d'affaires supérieur à son coût ?</h3>
+  <textarea class="reponse"></textarea>
+
+  <h3>3. Pourquoi faut-il également tenir compte des autres coûts de l'entreprise avant de parler de bénéfice ?</h3>
+  <textarea class="reponse"></textarea>
+</div>
+
+<div class="etape">
+  <h2>Étape 5 – Faire le bilan de notre prospection</h2>
+
+  <p>
+    Tu disposes maintenant de plusieurs indicateurs pour analyser
+    l'efficacité de la campagne.
+  </p>
+
+  <h3>1. Selon toi, cette action de prospection a-t-elle été efficace ?</h3>
+  <p>
+    Justifie ta réponse en utilisant au moins deux résultats chiffrés.
+  </p>
+  <textarea class="reponse"></textarea>
+
+  <h3>2. Que pourrait-on améliorer lors de la prochaine campagne de prospection ?</h3>
+  <textarea class="reponse"></textarea>
+
+  <h3>3. Rédige une courte conclusion à destination du responsable commercial.</h3>
+  <p>
+    Présente les principaux résultats et propose une amélioration.
+  </p>
+  <textarea class="reponse"></textarea>
+</div>
+
+<div class="encadre">
+  <h2>Les ressources pour réaliser ta mission</h2>
+
+  <p>
+    Tu peux consulter les ressources suivantes pour t'aider :
+  </p>
+
+  <ul>
+    <li>
+      <a href="https://www.economie.gouv.fr/entreprises"
+         target="_blank" rel="noopener">
+        Le site du ministère de l'Économie
+      </a>
+      : pour approfondir tes connaissances sur l'entreprise.
+    </li>
+
+    <li>
+      <a href="https://www.youtube.com/results?search_query=taux+de+transformation+commercial"
+         target="_blank" rel="noopener">
+        Comprendre le taux de transformation commercial
+      </a>
+      : des vidéos pour revoir les calculs.
+    </li>
+  </ul>
+</div>
+
+<div class="liens">
+  <a href="mission-08.html">← Mission 8</a>
+  <a href="mission-10.html">Mission 10 →</a>
+</div>
+
+</main>
+
+<footer>
+  Les Routes de l'Exception – Mission 9
+</footer>
+
+</body>
+</html>
