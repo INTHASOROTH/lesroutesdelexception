@@ -1,0 +1,397 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mission 8 - Les Routes de l'Exception</title>
+
+<style>
+:root {
+  --bleu: #102b50;
+  --or: #dca629;
+  --creme: #fff8e9;
+  --texte: #28364a;
+  --blanc: #ffffff;
+  --gris: #e8edf3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: var(--creme);
+  color: var(--texte);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: var(--blanc);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(16, 43, 80, 0.12);
+}
+
+/* BANNIÈRE */
+
+.banner {
+  width: 100%;
+  display: block;
+  height: auto;
+}
+
+/* EN-TÊTE */
+
+.header {
+  background: var(--bleu);
+  color: var(--blanc);
+  padding: 25px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.header p {
+  margin: 8px 0 0;
+  color: var(--or);
+  font-weight: bold;
+}
+
+/* CONTENU */
+
+.content {
+  padding: 25px;
+}
+
+h2 {
+  color: var(--bleu);
+  border-left: 5px solid var(--or);
+  padding-left: 12px;
+  margin-top: 30px;
+}
+
+h3 {
+  color: var(--bleu);
+}
+
+.intro {
+  background: var(--creme);
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.etape {
+  background: #f5f7fa;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0;
+  border: 1px solid var(--gris);
+}
+
+.numero {
+  display: inline-block;
+  background: var(--bleu);
+  color: var(--blanc);
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.question {
+  font-weight: bold;
+  margin: 15px 0 8px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 90px;
+  padding: 12px;
+  border: 2px solid #cbd4df;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  resize: vertical;
+  background: var(--blanc);
+}
+
+textarea:focus {
+  outline: 2px solid var(--or);
+  border-color: var(--or);
+}
+
+.ligne {
+  display: block;
+  width: 100%;
+  height: 35px;
+  border-bottom: 1px solid #aeb8c5;
+  margin-bottom: 8px;
+}
+
+.liens {
+  background: #fff8e9;
+  border: 1px solid var(--or);
+  padding: 18px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.liens a {
+  display: inline-block;
+  color: var(--bleu);
+  font-weight: bold;
+  margin: 5px 10px 5px 0;
+}
+
+.conseil {
+  background: #eaf1f8;
+  border-left: 5px solid var(--bleu);
+  padding: 15px;
+  border-radius: 5px;
+  margin: 20px 0;
+}
+
+.bilan {
+  background: var(--bleu);
+  color: var(--blanc);
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+.bilan h2 {
+  color: var(--or);
+  border-color: var(--or);
+}
+
+.bilan textarea {
+  color: var(--texte);
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--creme);
+  color: var(--bleu);
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 8px;
+  }
+
+  .content {
+    padding: 15px;
+  }
+
+  .header h1 {
+    font-size: 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- BANNIÈRE -->
+  <img src="banniere.png"
+       alt="Les Routes de l'Exception"
+       class="banner">
+
+  <div class="header">
+    <h1>MISSION 8</h1>
+    <p>Partir à la conquête de nouveaux clients</p>
+  </div>
+
+  <div class="content">
+
+    <div class="intro">
+      <h2>Ta mission</h2>
+
+      Les Routes de l’Exception souhaitent développer leur clientèle
+      et faire découvrir leurs prestations à de nouvelles personnes.
+
+      <br><br>
+
+      Ton tuteur te confie une mission : rechercher de nouveaux clients
+      potentiels et proposer des actions pour les convaincre de découvrir
+      l’entreprise.
+    </div>
+
+    <h2>Étape 1 – Découvrir nos clients</h2>
+
+    <div class="etape">
+      <span class="numero">1</span>
+
+      <p>
+        Avant de rechercher de nouveaux clients, tu dois identifier
+        les personnes susceptibles d’être intéressées par les prestations
+        des Routes de l’Exception.
+      </p>
+
+      <p class="question">
+        Qui sont les clients actuels de l’entreprise ?
+      </p>
+
+      <textarea placeholder="Présente les clients actuels de l'entreprise..."></textarea>
+
+      <p class="question">
+        Quels autres types de clients pourraient être intéressés ?
+      </p>
+
+      <textarea placeholder="Exemples : particuliers, entreprises, associations..."></textarea>
+
+      <p class="question">
+        Quels sont leurs besoins ou leurs attentes ?
+      </p>
+
+      <textarea placeholder="Explique ce que ces clients pourraient rechercher..."></textarea>
+    </div>
+
+    <h2>Étape 2 – Rechercher de nouveaux clients</h2>
+
+    <div class="etape">
+      <span class="numero">2</span>
+
+      <p>
+        Tu dois maintenant rechercher des personnes ou des organisations
+        qui pourraient devenir de nouveaux clients.
+      </p>
+
+      <div class="liens">
+        <h3>Pour t'aider dans tes recherches</h3>
+
+        <a href="https://www.google.fr/maps"
+           target="_blank" rel="noopener">
+          Google Maps
+        </a>
+
+        <a href="https://www.google.fr"
+           target="_blank" rel="noopener">
+          Google
+        </a>
+
+        <a href="https://www.pagesjaunes.fr"
+           target="_blank" rel="noopener">
+          PagesJaunes
+        </a>
+      </div>
+
+      <p class="question">
+        Quels outils as-tu utilisés pour rechercher de nouveaux clients ?
+      </p>
+
+      <textarea placeholder="Indique les sites, outils ou méthodes utilisés..."></textarea>
+
+      <p class="question">
+        Présente trois clients potentiels que tu as identifiés.
+      </p>
+
+      <p><strong>Client potentiel n°1</strong></p>
+      <textarea placeholder="Nom, activité, localisation et coordonnées professionnelles..."></textarea>
+
+      <p><strong>Client potentiel n°2</strong></p>
+      <textarea placeholder="Nom, activité, localisation et coordonnées professionnelles..."></textarea>
+
+      <p><strong>Client potentiel n°3</strong></p>
+      <textarea placeholder="Nom, activité, localisation et coordonnées professionnelles..."></textarea>
+    </div>
+
+    <h2>Étape 3 – Préparer une action de prospection</h2>
+
+    <div class="etape">
+      <span class="numero">3</span>
+
+      <p>
+        Pour attirer ces nouveaux clients, tu dois proposer une action
+        de prospection adaptée à leurs besoins.
+      </p>
+
+      <p class="question">
+        Quelle action pourrais-tu proposer ?
+      </p>
+
+      <p>
+        Exemple : envoyer un e-mail, téléphoner, distribuer une plaquette,
+        participer à un événement ou utiliser les réseaux sociaux.
+      </p>
+
+      <textarea placeholder="Présente ton idée d'action de prospection..."></textarea>
+
+      <p class="question">
+        Pourquoi cette action est-elle adaptée aux clients ciblés ?
+      </p>
+
+      <textarea placeholder="Explique ton choix..."></textarea>
+
+      <p class="question">
+        Quel message pourrais-tu utiliser pour donner envie
+        de découvrir les Routes de l’Exception ?
+      </p>
+
+      <textarea placeholder="Rédige ton message de prospection..."></textarea>
+    </div>
+
+    <h2>Étape 4 – Présenter tes propositions</h2>
+
+    <div class="etape">
+      <span class="numero">4</span>
+
+      <p>
+        Présente à ton tuteur les nouveaux clients que tu as identifiés
+        et l'action de prospection que tu proposes.
+      </p>
+
+      <p class="question">
+        Quelles sont les remarques ou les conseils de ton tuteur ?
+      </p>
+
+      <textarea placeholder="Note les remarques de ton tuteur..."></textarea>
+
+      <p class="question">
+        Quelles modifications dois-tu apporter à ta proposition ?
+      </p>
+
+      <textarea placeholder="Explique les modifications à effectuer..."></textarea>
+    </div>
+
+    <div class="bilan">
+      <h2>Mon bilan de mission</h2>
+
+      <p>
+        Qu'as-tu appris grâce à cette mission ?
+      </p>
+
+      <textarea placeholder="Explique ce que tu as appris sur la prospection et la recherche de nouveaux clients..."></textarea>
+
+      <p>
+        Quelles compétences as-tu mobilisées ?
+      </p>
+
+      <textarea placeholder="Exemples : rechercher des informations, communiquer, proposer une action..."></textarea>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    Les Routes de l'Exception – Carnet de missions PFMP
+  </div>
+
+</div>
+
+</body>
+</html>
