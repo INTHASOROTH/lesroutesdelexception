@@ -1,123 +1,409 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-# ✈️ Mission 4 – Faire connaître notre agence
+<title>Mission 4 - Les Routes de l'Exception</title>
 
-## 🎯 Votre mission
+<style>
+:root {
+  --bleu: #102b50;
+  --or: #dca629;
+  --creme: #fff8e9;
+  --texte: #28364a;
+  --blanc: #ffffff;
+}
 
-Notre agence de voyages souhaite attirer de nouveaux clients et développer sa notoriété.
+* {
+  box-sizing: border-box;
+}
 
-Vous êtes chargé(e) de créer une communication attractive pour donner envie aux clients de découvrir notre agence et ses offres.
+body {
+  margin: 0;
+  background: var(--creme);
+  color: var(--texte);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
 
-Votre objectif : **faire connaître notre agence et donner envie de voyager avec nous !**
+.banniere {
+  display: block;
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+}
 
----
+header {
+  background: var(--bleu);
+  color: white;
+  text-align: center;
+  padding: 18px;
+  border-bottom: 5px solid var(--or);
+}
 
-## 🔎 Étape 1 – Observer la concurrence
+header p {
+  margin: 0;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
 
-Avant de créer votre communication, observez ce que font les autres agences de voyages.
+main {
+  max-width: 950px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
 
-Consultez leurs sites Internet et leurs réseaux sociaux.
+h1 {
+  color: var(--bleu);
+  font-size: clamp(28px, 5vw, 42px);
+  line-height: 1.2;
+}
 
-**Agence de voyages étudiée :**
+h2, h3 {
+  color: var(--bleu);
+}
 
-À compléter ici.
+h2 {
+  border-bottom: 2px solid var(--or);
+  padding-bottom: 8px;
+}
 
-**Lien vers son site Internet ou ses réseaux sociaux :**
+.carte {
+  background: var(--blanc);
+  border: 1px solid #e8dfce;
+  border-radius: 14px;
+  padding: 25px;
+  margin: 25px 0;
+  box-shadow: 0 4px 12px rgba(16, 43, 80, 0.06);
+}
 
-À compléter ici.
+.numero {
+  color: #9a6b00;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
 
-**Quels types de communications utilise-t-elle ?**
+.contexte {
+  background: var(--bleu);
+  color: white;
+  padding: 20px 24px;
+  border-radius: 12px;
+  margin: 25px 0;
+}
 
-Exemples : publications sur les réseaux sociaux, affiches, vidéos, jeux-concours, promotions...
+.contexte strong {
+  color: var(--or);
+}
 
-À compléter ici.
+.note {
+  background: #fff3d3;
+  border-left: 5px solid var(--or);
+  padding: 15px;
+  border-radius: 7px;
+  margin: 20px 0;
+}
 
-**Quelle communication vous semble la plus attractive ? Pourquoi ?**
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 20px;
+  color: var(--bleu);
+}
 
-À compléter ici.
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #b9c1cb;
+  border-radius: 7px;
+  font: inherit;
+  background: white;
+}
 
----
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
 
-## 💡 Étape 2 – Imaginer une communication
+textarea.longue {
+  min-height: 150px;
+}
 
-Vous devez proposer une idée pour faire connaître notre agence.
+.ressources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0;
+}
 
-Vous pouvez par exemple :
-- Présenter une destination de rêve.
-- Mettre en avant une offre spéciale.
-- Organiser un jeu-concours.
-- Présenter les avantages de notre agence.
-- Donner envie aux clients de réserver leurs prochaines vacances.
+.lien, button {
+  display: inline-block;
+  background: var(--bleu);
+  color: white;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  font: inherit;
+}
 
-**Quelle idée avez-vous choisie ?**
+.lien:hover, button:hover {
+  background: #244b7b;
+}
 
-À compléter ici.
+button {
+  margin: 8px 5px 8px 0;
+}
 
-**À qui s'adresse votre communication ?**
+.bouton-or {
+  background: #9a6b00;
+}
 
-À compléter ici.
+footer {
+  background: var(--bleu);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+}
 
-**Quel message souhaitez-vous faire passer ?**
+@media (max-width: 600px) {
+  main {
+    margin: 20px auto;
+    padding: 0 14px;
+  }
 
-À compléter ici.
+  .carte {
+    padding: 18px;
+  }
+}
 
----
+@media print {
+  body {
+    background: white;
+  }
 
-## 🎨 Étape 3 – Créer votre communication
+  button, .ressources {
+    display: none;
+  }
 
-Vous allez maintenant réaliser votre création à l'aide de l'un des outils suivants :
+  .carte {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+}
+</style>
+</head>
 
-- **Canva** : https://www.canva.com/
-- **Zeoob** : https://www.zehoob.fr/
+<body>
 
-Vous pouvez réaliser une publication Instagram, une story, une affiche ou tout autre support adapté à votre idée.
+<img src="banniere.png"
+     alt="Les Routes de l'Exception, agence de voyages"
+     class="banniere">
 
-### Votre création doit contenir :
-- Le nom de notre agence.
-- Un visuel attractif.
-- Un message clair et accrocheur.
-- Une information qui donne envie de découvrir notre agence.
-- Un appel à l'action : contacter l'agence, découvrir nos offres, réserver...
+<header>
+  <p>AGENCE DE VOYAGES • COMMUNICATION</p>
+</header>
 
-**Outil utilisé :**
+<main>
 
-À compléter ici.
+<div class="numero">Mission 04 • Communication commerciale</div>
+<h1>Faire connaître notre agence</h1>
 
-**Type de communication réalisé :**
+<div class="contexte">
+  <strong>Contexte professionnel</strong>
+  <p>
+    Notre agence de voyages souhaite attirer de nouveaux clients et
+    développer sa notoriété.
+  </p>
 
-À compléter ici.
+  <strong>Votre mission</strong>
+  <p>
+    Vous êtes chargé(e) de créer une communication attractive pour donner
+    envie aux clients de découvrir notre agence et ses offres.
+  </p>
+  <p><strong>Votre objectif : faire connaître notre agence et donner envie de voyager avec nous !</strong></p>
+</div>
 
-**Votre création :**
+<form id="mission">
 
-Insérez votre création ou ajoutez le lien vers celle-ci ici.
+<section class="carte">
+  <h2>Étape 1 – Observer la concurrence</h2>
 
----
+  <p>
+    Avant de créer votre communication, observez ce que font les autres
+    agences de voyages. Consultez leurs sites Internet et leurs réseaux sociaux.
+  </p>
 
-## 📢 Étape 4 – Préparer la diffusion
+  <label for="agence">Agence de voyages étudiée</label>
+  <input id="agence" type="text" placeholder="Indiquez le nom de l'agence">
 
-Votre communication est prête ! Vous devez maintenant expliquer comment elle pourrait être diffusée.
+  <label for="lien_concurrent">Lien vers son site Internet ou ses réseaux sociaux</label>
+  <input id="lien_concurrent" type="url" placeholder="Copiez-collez le lien">
 
-**Sur quel réseau social ou support souhaitez-vous la publier ?**
+  <label for="types_communication">Quels types de communications utilise-t-elle ?</label>
+  <textarea id="types_communication"
+            placeholder="Exemples : publications sur les réseaux sociaux, affiches, vidéos, jeux-concours, promotions..."></textarea>
 
-À compléter ici.
+  <label for="communication_attractive">Quelle communication vous semble la plus attractive ? Pourquoi ?</label>
+  <textarea id="communication_attractive"
+            placeholder="Décrivez-la et expliquez votre choix..."></textarea>
+</section>
 
-**À quel moment serait-il intéressant de la publier ?**
+<section class="carte">
+  <h2>Étape 2 – Imaginer une communication</h2>
 
-À compléter ici.
+  <p>Vous devez proposer une idée pour faire connaître notre agence.</p>
 
-**Comment pourriez-vous vérifier si votre communication a été efficace ?**
+  <div class="note">
+    <strong>Quelques idées :</strong>
+    <ul>
+      <li>Présenter une destination de rêve.</li>
+      <li>Mettre en avant une offre spéciale.</li>
+      <li>Organiser un jeu-concours.</li>
+      <li>Présenter les avantages de notre agence.</li>
+      <li>Donner envie aux clients de réserver leurs prochaines vacances.</li>
+    </ul>
+  </div>
 
-Exemples : nombre de vues, de mentions J'aime, de commentaires, de visites sur le site Internet ou de demandes de renseignements.
+  <label for="idee">Quelle idée avez-vous choisie ?</label>
+  <textarea id="idee" placeholder="Décrivez votre idée de communication..."></textarea>
 
-À compléter ici.
+  <label for="cible">À qui s'adresse votre communication ?</label>
+  <textarea id="cible" placeholder="Exemples : familles, couples, jeunes voyageurs..."></textarea>
 
----
+  <label for="message">Quel message souhaitez-vous faire passer ?</label>
+  <textarea id="message" placeholder="Rédigez le message principal de votre communication..."></textarea>
+</section>
 
-## ✅ Vérification avant de rendre votre travail
+<section class="carte">
+  <h2>Étape 3 – Créer votre communication</h2>
 
-- [ ] J'ai observé la communication d'une agence concurrente.
-- [ ] J'ai imaginé une idée pour faire connaître notre agence.
-- [ ] J'ai réalisé une communication sur Canva ou Zeoob.
-- [ ] J'ai ajouté ma création ou son lien.
-- [ ] J'ai expliqué comment la diffuser et mesurer son efficacité.
+  <p>
+    Réalisez votre création à l'aide de l'un des outils proposés.
+    Vous pouvez créer une publication Instagram, une story, une affiche
+    ou un autre support adapté à votre idée.
+  </p>
 
-**Votre objectif : donner envie aux clients de découvrir notre agence et de voyager avec nous !**
+  <div class="ressources">
+    <a class="lien" href="https://www.canva.com/" target="_blank" rel="noopener">
+      Accéder à Canva
+    </a>
+    <a class="lien" href="https://www.zehoob.fr/" target="_blank" rel="noopener">
+      Accéder à Zeoob
+    </a>
+  </div>
+
+  <div class="note">
+    <strong>Votre création doit contenir :</strong>
+    <ul>
+      <li>Le nom de notre agence.</li>
+      <li>Un visuel attractif.</li>
+      <li>Un message clair et accrocheur.</li>
+      <li>Une information qui donne envie de découvrir notre agence.</li>
+      <li>Un appel à l'action : contacter l'agence, découvrir nos offres, réserver...</li>
+    </ul>
+  </div>
+
+  <label for="outil">Outil utilisé</label>
+  <input id="outil" type="text" placeholder="Canva, Zeoob ou autre outil autorisé">
+
+  <label for="type_creation">Type de communication réalisé</label>
+  <input id="type_creation" type="text" placeholder="Publication, story, affiche, jeu-concours...">
+
+  <label for="creation">Votre création ou le lien vers celle-ci</label>
+  <textarea class="longue" id="creation"
+            placeholder="Ajoutez ici le lien vers votre création ou indiquez où elle est enregistrée, selon les consignes du professeur."></textarea>
+</section>
+
+<section class="carte">
+  <h2>Étape 4 – Préparer la diffusion</h2>
+
+  <p>
+    Votre communication est prête ! Vous devez maintenant expliquer
+    comment elle pourrait être diffusée.
+  </p>
+
+  <label for="support">Sur quel réseau social ou support souhaitez-vous la publier ?</label>
+  <textarea id="support" placeholder="Indiquez le réseau social ou le support choisi..."></textarea>
+
+  <label for="moment">À quel moment serait-il intéressant de la publier ?</label>
+  <textarea id="moment" placeholder="Précisez le moment et expliquez pourquoi..."></textarea>
+
+  <label for="efficacite">Comment pourriez-vous vérifier si votre communication a été efficace ?</label>
+  <textarea id="efficacite"
+            placeholder="Exemples : nombre de vues, de mentions J'aime, de commentaires, de visites sur le site ou de demandes de renseignements..."></textarea>
+</section>
+
+</form>
+
+<section class="carte">
+  <h2>Vérification avant de rendre votre travail</h2>
+
+  <ul>
+    <li>J'ai observé la communication d'une agence concurrente.</li>
+    <li>J'ai imaginé une idée pour faire connaître notre agence.</li>
+    <li>J'ai réalisé une communication sur Canva ou Zeoob.</li>
+    <li>J'ai ajouté ma création ou son lien.</li>
+    <li>J'ai expliqué comment la diffuser et mesurer son efficacité.</li>
+  </ul>
+
+  <button type="button" onclick="telecharger()">Télécharger mes réponses</button>
+  <button type="button" class="bouton-or" onclick="window.print()">Imprimer / Enregistrer en PDF</button>
+
+  <p id="message_telechargement" aria-live="polite"></p>
+
+  <div class="note">
+    <strong>À rendre :</strong>
+    Votre fiche complétée et votre création, selon les consignes de votre professeur.
+  </div>
+</section>
+
+</main>
+
+<footer>
+  Les Routes de l'Exception • Votre aventure professionnelle commence ici
+</footer>
+
+<script>
+function telecharger() {
+  const champs = document.querySelectorAll(
+    "#mission input, #mission textarea, #mission select"
+  );
+
+  let contenu = "LES ROUTES DE L'EXCEPTION\nMISSION 4 – FAIRE CONNAÎTRE NOTRE AGENCE\n\n";
+
+  champs.forEach(champ => {
+    const label = document.querySelector('label[for="' + champ.id + '"]');
+    const titre = label ? label.innerText : champ.id;
+
+    contenu += titre + "\n";
+    contenu += (champ.value.trim() || "Non renseigné") + "\n\n";
+  });
+
+  const fichier = new Blob(["\uFEFF" + contenu], {
+    type: "text/plain;charset=utf-8"
+  });
+
+  const url = URL.createObjectURL(fichier);
+  const lien = document.createElement("a");
+
+  lien.href = url;
+  lien.download = "mission-04-reponses.txt";
+  document.body.appendChild(lien);
+  lien.click();
+  lien.remove();
+
+  URL.revokeObjectURL(url);
+
+  document.getElementById("message_telechargement").textContent =
+    "Votre fichier de réponses a été téléchargé. Pensez à le déposer selon les consignes de votre professeur.";
+}
+</script>
+
+</body>
+</html>
