@@ -1,17 +1,576 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Mission 4 - Faire connaître notre agence</title>
+
+  <style>
+    :root {
+      --bleu: #102b50;
+      --or: #dca629;
+      --creme: #fff8e9;
+      --texte: #28364a;
+      --blanc: #ffffff;
+      --bleu-clair: #edf3fa;
+      --or-clair: #fff3d4;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--creme);
+      color: var(--texte);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    .page {
+      max-width: 950px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+
+    .banniere {
+      display: block;
+      width: 100%;
+      max-height: 230px;
+      object-fit: cover;
+      border-radius: 14px;
+      margin-bottom: 22px;
+    }
+
+    .entete {
+      background: var(--bleu);
+      color: var(--blanc);
+      padding: 28px;
+      border-radius: 14px;
+      margin-bottom: 22px;
+    }
+
+    .surtitre {
+      margin: 0 0 8px;
+      color: var(--or);
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      line-height: 1.2;
+    }
+
+    .objectif {
+      margin: 14px 0 0;
+      font-size: 1.08rem;
+    }
+
+    .brief {
+      background: var(--or-clair);
+      border-left: 6px solid var(--or);
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 24px;
+    }
+
+    .brief h2 {
+      margin: 0 0 8px;
+      color: var(--bleu);
+    }
+
+    .etape {
+      background: var(--blanc);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 20px;
+      border-top: 5px solid var(--or);
+      box-shadow: 0 3px 12px rgba(16, 43, 80, 0.08);
+    }
+
+    .etape-entete {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .numero {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--bleu);
+      color: var(--blanc);
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    h2 {
+      margin: 0;
+      color: var(--bleu);
+      font-size: 1.4rem;
+    }
+
+    h3 {
+      color: var(--bleu);
+      margin: 20px 0 8px;
+      font-size: 1.05rem;
+    }
+
+    ul {
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .aide {
+      background: var(--bleu-clair);
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+
+    .aide strong {
+      color: var(--bleu);
+    }
+
+    .liens {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .lien {
+      display: inline-block;
+      background: var(--bleu);
+      color: var(--blanc);
+      padding: 10px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .lien:hover {
+      background: #1d4778;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      color: var(--bleu);
+      margin: 16px 0 6px;
+    }
+
+    input[type="text"],
+    input[type="url"],
+    textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #b8c2ce;
+      border-radius: 8px;
+      font: inherit;
+      background: #fff;
+    }
+
+    textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+
+    .production {
+      border: 2px dashed var(--or);
+      background: #fffdf7;
+      border-radius: 14px;
+      padding: 22px;
+      margin-top: 24px;
+    }
+
+    .production h2 {
+      margin-bottom: 8px;
+    }
+
+    .checklist {
+      background: var(--bleu-clair);
+      border-radius: 14px;
+      padding: 22px;
+      margin-top: 24px;
+    }
+
+    .checklist h2 {
+      margin-bottom: 14px;
+    }
+
+    .checklist label {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: var(--texte);
+      font-weight: normal;
+      margin: 10px 0;
+    }
+
+    .checklist input {
+      width: auto;
+      margin-top: 6px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    button {
+      border: 0;
+      border-radius: 8px;
+      padding: 12px 18px;
+      font: inherit;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .principal {
+      background: var(--bleu);
+      color: var(--blanc);
+    }
+
+    .secondaire {
+      background: var(--or);
+      color: var(--bleu);
+    }
+
+    .pied {
+      text-align: center;
+      color: #647184;
+      font-size: 0.9rem;
+      margin-top: 28px;
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      .page {
+        max-width: none;
+        padding: 0;
+      }
+
+      .actions,
+      .liens {
+        display: none;
+      }
+
+      .etape,
+      .brief,
+      .production,
+      .checklist {
+        break-inside: avoid;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+
 <body>
   <main class="page">
 
     <img
       class="banniere"
       src="banniere.png"
-      alt="Les Routes de l’Exception"
+      alt="Bannière Les Routes de l’Exception"
     >
 
     <header class="entete">
       <p class="surtitre">Votre mission</p>
       <h1>Faire connaître notre agence</h1>
       <p class="objectif">
-        Vous devez imaginer une communication pour donner envie au public
-        de découvrir notre agence et ses offres.
+        Vous allez imaginer et créer un support de communication afin de faire
+        connaître notre agence et donner envie au public de découvrir ses offres.
       </p>
     </header>
+
+    <section class="brief">
+      <h2>Votre défi</h2>
+      <p>
+        Comment attirer l’attention de futurs clients et leur donner envie
+        de découvrir Les Routes de l’Exception ?
+      </p>
+      <p>
+        Pour réussir votre mission, vous allez observer la communication d’une
+        agence concurrente, imaginer votre propre communication, créer un support
+        puis préparer sa diffusion.
+      </p>
+    </section>
+
+    <section class="etape">
+      <div class="etape-entete">
+        <span class="numero">1</span>
+        <h2>Observer la concurrence</h2>
+      </div>
+
+      <p>
+        Choisissez une agence de voyage et observez les moyens qu’elle utilise
+        pour se faire connaître.
+      </p>
+
+      <label for="agence">Nom de l’agence étudiée</label>
+      <input id="agence" type="text" placeholder="Indiquez le nom de l’agence">
+
+      <label for="site">Lien vers son site Internet</label>
+      <input id="site" type="url" placeholder="https://...">
+
+      <label for="supports">
+        Quels moyens de communication cette agence utilise-t-elle ?
+      </label>
+      <textarea
+        id="supports"
+        placeholder="Ex. : site Internet, réseaux sociaux, affiches, brochures…"
+      ></textarea>
+
+      <label for="atouts">
+        Qu’est-ce qui rend sa communication attractive ?
+      </label>
+      <textarea
+        id="atouts"
+        placeholder="Expliquez ce qui attire votre attention : visuels, couleurs, message, offres…"
+      ></textarea>
+    </section>
+
+    <section class="etape">
+      <div class="etape-entete">
+        <span class="numero">2</span>
+        <h2>Imaginer notre communication</h2>
+      </div>
+
+      <p>
+        À partir de vos observations, imaginez une communication adaptée
+        à notre agence et à ses futurs clients.
+      </p>
+
+      <label for="idee">Quelle est votre idée de communication ?</label>
+      <textarea
+        id="idee"
+        placeholder="Que souhaitez-vous faire connaître ou mettre en avant ?"
+      ></textarea>
+
+      <label for="cible">À qui s’adresse votre communication ?</label>
+      <textarea
+        id="cible"
+        placeholder="Décrivez le public que vous souhaitez toucher."
+      ></textarea>
+
+      <label for="message">Quel message souhaitez-vous faire passer ?</label>
+      <textarea
+        id="message"
+        placeholder="Rédigez le message principal de votre communication."
+      ></textarea>
+    </section>
+
+    <section class="etape">
+      <div class="etape-entete">
+        <span class="numero">3</span>
+        <h2>Créer votre support de communication</h2>
+      </div>
+
+      <p>
+        Réalisez votre support avec l’outil de votre choix.
+      </p>
+
+      <div class="aide">
+        <strong>Important : respectez l’identité visuelle de l’agence.</strong>
+        <p>
+          Consultez le mood board et utilisez les éléments graphiques de
+          Les Routes de l’Exception : couleurs, typographies, style des visuels
+          et autres éléments proposés.
+        </p>
+        <a
+          href="https://digipad.app/p/2026833/bb5d57071cdc2"
+          target="_blank"
+          rel="noopener"
+        >
+          Consulter le mood board de l’agence
+        </a>
+      </div>
+
+      <div class="liens">
+        <a
+          class="lien"
+          href="https://www.canva.com/"
+          target="_blank"
+          rel="noopener"
+        >
+          Ouvrir Canva
+        </a>
+
+        <a
+          class="lien"
+          href="https://www.zeoob.com/"
+          target="_blank"
+          rel="noopener"
+        >
+          Ouvrir Zeoob
+        </a>
+      </div>
+
+      <div class="aide">
+        <strong>Votre support doit comporter :</strong>
+        <ul>
+          <li>le nom de l’agence ;</li>
+          <li>un visuel adapté ;</li>
+          <li>un message clair et accrocheur ;</li>
+          <li>des informations attractives ;</li>
+          <li>une invitation à agir : contacter l’agence, découvrir une offre, visiter le site…</li>
+          <li>les éléments graphiques de l’agence, en cohérence avec le mood board.</li>
+        </ul>
+      </div>
+
+      <label for="outil">Quel outil avez-vous utilisé ?</label>
+      <input id="outil" type="text" placeholder="Canva, Zeoob…">
+
+      <label for="type">Quel type de support avez-vous créé ?</label>
+      <input id="type" type="text" placeholder="Publication, story, affiche…">
+
+      <label for="creation">Lien vers votre création</label>
+      <input
+        id="creation"
+        type="url"
+        placeholder="Collez ici le lien de votre création"
+      >
+    </section>
+
+    <section class="etape">
+      <div class="etape-entete">
+        <span class="numero">4</span>
+        <h2>Préparer la diffusion</h2>
+      </div>
+
+      <p>
+        Réfléchissez à la manière dont votre communication pourrait être diffusée
+        et à la façon dont vous pourriez mesurer son efficacité.
+      </p>
+
+      <label for="diffusion">
+        Sur quel support ou réseau pourriez-vous diffuser votre communication ?
+      </label>
+      <textarea
+        id="diffusion"
+        placeholder="Ex. : Instagram, site Internet, affichage…"
+      ></textarea>
+
+      <label for="moment">À quel moment pourriez-vous la diffuser ?</label>
+      <textarea
+        id="moment"
+        placeholder="Indiquez le moment choisi et expliquez pourquoi."
+      ></textarea>
+
+      <label for="efficacite">
+        Comment pourriez-vous vérifier si votre communication est efficace ?
+      </label>
+      <textarea
+        id="efficacite"
+        placeholder="Ex. : nombre de vues, de mentions J’aime, de commentaires, de visites du site ou de demandes de renseignements…"
+      ></textarea>
+    </section>
+
+    <section class="production">
+      <h2>À remettre</h2>
+      <p>
+        Votre support de communication et le lien permettant de le consulter.
+        Vérifiez que votre création est lisible, attractive et cohérente avec
+        l’identité visuelle de l’agence.
+      </p>
+    </section>
+
+    <section class="checklist">
+      <h2>Je vérifie avant de terminer</h2>
+
+      <label>
+        <input type="checkbox">
+        J’ai observé la communication d’une agence concurrente.
+      </label>
+
+      <label>
+        <input type="checkbox">
+        J’ai défini mon idée, ma cible et mon message.
+      </label>
+
+      <label>
+        <input type="checkbox">
+        J’ai consulté le mood board et utilisé les éléments graphiques de l’agence.
+      </label>
+
+      <label>
+        <input type="checkbox">
+        Mon support contient tous les éléments demandés.
+      </label>
+
+      <label>
+        <input type="checkbox">
+        J’ai réfléchi à la diffusion et à la mesure de l’efficacité.
+      </label>
+
+      <label>
+        <input type="checkbox">
+        J’ai ajouté le lien de ma création.
+      </label>
+    </section>
+
+    <div class="actions">
+      <button class="principal" onclick="window.print()">
+        Imprimer / enregistrer en PDF
+      </button>
+
+      <button class="secondaire" onclick="telecharger()">
+        Télécharger mes réponses
+      </button>
+    </div>
+
+    <p class="pied">Les Routes de l’Exception — Mission 4</p>
+
+  </main>
+
+  <script>
+    function telecharger() {
+      const champs = document.querySelectorAll(
+        'input[type="text"], input[type="url"], textarea'
+      );
+
+      let contenu = "MISSION 4 — FAIRE CONNAÎTRE NOTRE AGENCE\n\n";
+
+      champs.forEach(champ => {
+        const etiquette = document.querySelector(`label[for="${champ.id}"]`);
+
+        if (etiquette) {
+          contenu += etiquette.innerText + "\n";
+          contenu += (champ.value || "À compléter") + "\n\n";
+        }
+      });
+
+      const fichier = new Blob(
+        [contenu],
+        { type: "text/plain;charset=utf-8" }
+      );
+
+      const lien = document.createElement("a");
+      lien.href = URL.createObjectURL(fichier);
+      lien.download = "mission-04-reponses.txt";
+      lien.click();
+
+      URL.revokeObjectURL(lien.href);
+    }
+  </script>
+</body>
+</html>
