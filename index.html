@@ -1,244 +1,609 @@
-<img src="bannière.png" alt="Bannière de l'agence" style="width:100%; height:auto;">
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Les Routes de l'Exception – Mes missions</title>
 
-  <title>Les Routes de l'Exception | Agence de voyages</title>
+<style>
+:root {
+    --bleu: #123d66;
+    --bleu-clair: #eaf2f8;
+    --or: #d99a16;
+    --fond: #f5f7fa;
+    --texte: #25364a;
+    --vert: #21865b;
+}
 
-  <style>
-    :root {
-      --bleu: #102b50;
-      --or: #dca629;
-      --creme: #fff8e9;
-      --texte: #28364a;
-      --blanc: #ffffff;
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--fond);
+    color: var(--texte);
+}
+
+/* BANNIERE */
+
+.banniere {
+    width: 100%;
+    display: block;
+    max-height: 260px;
+    object-fit: cover;
+}
+
+/* PRESENTATION GENERALE */
+
+.page {
+    max-width: 1250px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.carte-principale {
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(18, 61, 102, 0.12);
+    overflow: hidden;
+}
+
+.entete {
+    background: var(--bleu);
+    color: white;
+    padding: 25px 35px;
+}
+
+.entete h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.entete p {
+    margin: 8px 0 0;
+    font-size: 16px;
+}
+
+.contenu {
+    display: grid;
+    grid-template-columns: 0.85fr 1.4fr;
+    gap: 35px;
+    padding: 30px;
+}
+
+/* COLONNE DE GAUCHE */
+
+.accueil h2 {
+    color: var(--bleu);
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.accueil p {
+    line-height: 1.7;
+}
+
+.encadre {
+    background: var(--bleu-clair);
+    border-left: 5px solid var(--or);
+    padding: 18px;
+    border-radius: 8px;
+    margin-top: 25px;
+}
+
+.encadre strong {
+    color: var(--bleu);
+}
+
+.bouton-tribu {
+    display: inline-block;
+    background: var(--bleu);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.bouton-tribu:hover {
+    background: #205886;
+}
+
+/* COLONNE DES MISSIONS */
+
+.missions h2 {
+    color: var(--bleu);
+    margin-top: 0;
+}
+
+.progression {
+    background: var(--bleu-clair);
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.progression-texte {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.progression-texte span {
+    color: var(--vert);
+    font-size: 22px;
+}
+
+.barre {
+    height: 12px;
+    background: #d4dfeb;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.barre-interne {
+    height: 100%;
+    width: 0%;
+    background: var(--vert);
+    transition: width 0.3s;
+}
+
+.choix-progression {
+    margin-bottom: 22px;
+}
+
+.choix-progression label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #cbd6e2;
+    border-radius: 8px;
+    font-size: 16px;
+    background: white;
+    color: var(--texte);
+}
+
+/* LISTE DES MISSIONS */
+
+.liste-missions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.mission {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid #dce3eb;
+    border-radius: 10px;
+    background: white;
+}
+
+.mission.realisee {
+    background: #f0f8f3;
+    border-color: #b7ddc6;
+}
+
+.mission.accessible {
+    border: 2px solid var(--or);
+    background: #fffaf0;
+}
+
+.mission.verrouillee {
+    background: #f1f3f5;
+    color: #788493;
+}
+
+.mission input[type="checkbox"] {
+    width: 21px;
+    height: 21px;
+    flex-shrink: 0;
+    accent-color: var(--vert);
+}
+
+.mission-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.mission-info strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.mission-info small {
+    color: #657487;
+}
+
+.lien-mission {
+    display: inline-block;
+    padding: 9px 13px;
+    border-radius: 7px;
+    background: var(--bleu);
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.lien-mission:hover {
+    background: #205886;
+}
+
+.lien-verrouille {
+    color: #788493;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* PIED DE PAGE */
+
+.pied {
+    text-align: center;
+    padding: 20px;
+    color: #657487;
+    font-size: 14px;
+    border-top: 1px solid #e2e8ef;
+}
+
+/* AFFICHAGE SUR TELEPHONE */
+
+@media (max-width: 850px) {
+    .contenu {
+        grid-template-columns: 1fr;
+        padding: 20px;
     }
 
-    * {
-      box-sizing: border-box;
+    .entete {
+        padding: 20px;
     }
 
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      color: var(--texte);
-      background: var(--creme);
+    .entete h1 {
+        font-size: 23px;
     }
 
-    header {
-      background: var(--bleu);
-      padding: 18px 5%;
-      text-align: center;
+    .page {
+        margin: 10px auto;
+        padding: 10px;
     }
 
-    header img {
-      width: 100%;
-      max-width: 1200px;
-      height: auto;
-      display: block;
-      margin: auto;
-      border-radius: 12px;
+    .mission {
+        flex-wrap: wrap;
     }
 
-    main {
-      max-width: 1000px;
-      margin: 40px auto;
-      padding: 0 20px;
+    .lien-mission,
+    .lien-verrouille {
+        margin-left: 33px;
     }
-
-    .bienvenue {
-      background: var(--blanc);
-      border-radius: 20px;
-      padding: 40px;
-      box-shadow: 0 5px 20px #102b5015;
-      border-top: 5px solid var(--or);
-    }
-
-    .etiquette {
-      display: inline-block;
-      background: #fff1c9;
-      color: var(--bleu);
-      padding: 8px 16px;
-      border-radius: 30px;
-      font-weight: bold;
-      font-size: 14px;
-      margin-bottom: 15px;
-    }
-
-    h1 {
-      color: var(--bleu);
-      font-size: 36px;
-      margin: 10px 0 20px;
-    }
-
-    h2 {
-      color: var(--bleu);
-      margin-top: 30px;
-    }
-
-    p {
-      font-size: 18px;
-      line-height: 1.7;
-    }
-
-    .signature {
-      color: var(--bleu);
-      font-weight: bold;
-    }
-
-    .objectif {
-      background: var(--bleu);
-      color: var(--blanc);
-      border-radius: 16px;
-      padding: 25px;
-      margin-top: 30px;
-    }
-
-    .objectif h2 {
-      color: var(--or);
-      margin-top: 0;
-    }
-
-    .bouton {
-      display: inline-block;
-      background: var(--bleu);
-      color: var(--blanc);
-      text-decoration: none;
-      padding: 16px 30px;
-      border-radius: 8px;
-      font-size: 18px;
-      font-weight: bold;
-      margin-top: 25px;
-      transition: 0.3s;
-    }
-
-    .bouton:hover {
-      background: #1d4778;
-      transform: translateY(-2px);
-    }
-
-    footer {
-      text-align: center;
-      background: var(--bleu);
-      color: var(--blanc);
-      padding: 25px;
-      margin-top: 50px;
-    }
-
-    footer span {
-      color: var(--or);
-    }
-
-    @media (max-width: 600px) {
-      .bienvenue {
-        padding: 25px;
-      }
-
-      h1 {
-        font-size: 28px;
-      }
-
-      p {
-        font-size: 16px;
-      }
-    }
-  </style>
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <img src="banniere.png"
-         alt="Les Routes de l'Exception, agence de voyages">
-  </header>
+<!-- BANNIERE DE L'AGENCE -->
+<img src="banniere.png"
+     alt="Les Routes de l'Exception – Agence de voyages"
+     class="banniere">
 
-  <main>
+<div class="page">
 
-    <section class="bienvenue">
+<div class="carte-principale">
 
-      <div class="etiquette">
-        Bienvenue dans notre agence
-      </div>
+    <header class="entete">
+        <h1>Bienvenue chez Les Routes de l'Exception !</h1>
+        <p>Votre parcours professionnel au sein de notre agence de voyages</p>
+    </header>
 
-      <h1>Bienvenue chez Les Routes de l'Exception !</h1>
+    <main class="contenu">
 
-      <p>
-        Bonjour et bienvenue !
-      </p>
+        <!-- COLONNE GAUCHE : ACCUEIL -->
 
-      <p>
-        Tu viens d'intégrer notre agence de voyages
-        <strong>Les Routes de l'Exception</strong>
-        dans le cadre de ta période de formation
-        en milieu professionnel.
-      </p>
+        <section class="accueil">
 
-      <p>
-        Notre agence est spécialisée dans la création
-        de voyages uniques et sur mesure.
-        Nous proposons à nos clients des séjours,
-        des circuits et des escapades pour leur faire
-        vivre des expériences inoubliables.
-      </p>
+            <h2>Bienvenue dans l'équipe !</h2>
 
-      <p>
-        Durant cette période, tu vas découvrir le
-        fonctionnement de notre entreprise, participer
-        à son activité et contribuer à son développement.
-      </p>
+            <p>
+                Durant votre PFMP, vous allez participer à la vie de notre
+                agence et réaliser différentes missions professionnelles.
+            </p>
 
-      <p>
-        Tu vas pouvoir mettre en pratique tes compétences,
-        découvrir de nouvelles méthodes de travail
-        et relever des défis professionnels.
-      </p>
+            <p>
+                Avancez à votre rythme, en respectant l'ordre des missions.
+                Chaque travail réalisé doit être téléchargé et déposé sur
+                Tribu.
+            </p>
 
-      <div class="objectif">
-        <h2>Notre objectif commun</h2>
+            <div class="encadre">
+                <strong>Avant de commencer :</strong>
 
-        <p>
-          Développer l'activité de notre agence,
-          proposer des offres attractives et donner
-          envie à nos clients de découvrir le monde !
-        </p>
-      </div>
+                <p>
+                    1. Indiquez votre dernière mission réalisée.<br>
+                    2. Vérifiez que votre travail est déposé sur Tribu.<br>
+                    3. Cliquez sur la mission suivante.
+                </p>
+            </div>
 
-      <h2>Prêt(e) à embarquer ?</h2>
+            <div class="encadre">
+                <strong>Pour chaque mission :</strong>
 
-      <p>
-        Tout au long de ton parcours, tu vas réaliser
-        différentes missions pour participer à la vie
-        de notre agence.
-      </p>
+                <p>
+                    Réalisez le travail demandé, téléchargez vos réponses
+                    et déposez-les sur Tribu.
+                </p>
 
-      <p>
-        Nous comptons sur ta motivation, ta curiosité
-        et ton esprit d'équipe pour faire de cette
-        expérience une réussite !
-      </p>
+                <p>
+                    Vous pouvez ensuite cocher la mission réalisée.
+                </p>
+            </div>
 
-      <p class="signature">
-        Toute l'équipe des Routes de l'Exception
-        te souhaite une excellente PFMP.
-      </p>
+            <a href="https://tribu.phm.education.gouv.fr/"
+               target="_blank"
+               rel="noopener"
+               class="bouton-tribu">
+                Accéder à Tribu
+            </a>
 
-      <a href="missions.html" class="bouton">
-        Découvrir mes missions →
-      </a>
+        </section>
 
-    </section>
+        <!-- COLONNE DROITE : SOMMAIRE -->
 
-  </main>
+        <section class="missions">
 
-  <footer>
-    <p>
-      Les Routes de l'Exception
-      <span>✦</span>
-      Agence de voyages
-    </p>
-  </footer>
+            <h2>Mon parcours de missions</h2>
+
+            <!-- PROGRESSION -->
+
+            <div class="progression">
+
+                <div class="progression-texte">
+                    <label>Ma progression</label>
+                    <span id="pourcentage">0 %</span>
+                </div>
+
+                <div class="barre">
+                    <div class="barre-interne" id="barreInterne"></div>
+                </div>
+
+                <p id="texteProgression">
+                    0 mission réalisée sur 12
+                </p>
+
+            </div>
+
+            <!-- DECLARATION DE PROGRESSION -->
+
+            <div class="choix-progression">
+
+                <label for="derniereMission">
+                    Jusqu'à quelle mission ai-je terminé mon travail ?
+                </label>
+
+                <select id="derniereMission">
+                    <option value="0">Je n'ai encore terminé aucune mission</option>
+                    <option value="1">J'ai terminé la mission 1</option>
+                    <option value="2">J'ai terminé la mission 2</option>
+                    <option value="3">J'ai terminé la mission 3</option>
+                    <option value="4">J'ai terminé la mission 4</option>
+                    <option value="5">J'ai terminé la mission 5</option>
+                    <option value="6">J'ai terminé la mission 6</option>
+                    <option value="7">J'ai terminé la mission 7</option>
+                    <option value="8">J'ai terminé la mission 8</option>
+                    <option value="9">J'ai terminé la mission 9</option>
+                    <option value="10">J'ai terminé la mission 10</option>
+                    <option value="11">J'ai terminé la mission 11</option>
+                    <option value="12">J'ai terminé la mission 12</option>
+                </select>
+
+            </div>
+
+            <!-- LISTE DES MISSIONS -->
+
+            <div class="liste-missions" id="listeMissions">
+
+                <!-- Les missions sont générées automatiquement -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="pied">
+        Les Routes de l'Exception – Votre agence de voyages
+    </footer>
+
+</div>
+</div>
+
+<script>
+
+// TITRES DES MISSIONS
+// Tu pourras remplacer ces titres par les titres exacts.
+
+const missions = [
+    "Organiser les rendez-vous de l'agence",
+    "Découvrir l'agence",
+    "Découvrir les besoins de notre client",
+    "Réaliser votre premier devis dans Odoo",
+    "Mission 5",
+    "Mission 6",
+    "Trouver de nouveaux partenaires",
+    "Partir à la conquête de nouveaux clients",
+    "Mesurer les résultats de notre prospection",
+    "Réaliser un accueil téléphonique",
+    "Mission 11",
+    "Mettre à jour les fiches clients"
+];
+
+const totalMissions = missions.length;
+
+const liste = document.getElementById("listeMissions");
+const choix = document.getElementById("derniereMission");
+
+const pourcentage = document.getElementById("pourcentage");
+const barre = document.getElementById("barreInterne");
+const texteProgression = document.getElementById("texteProgression");
+
+// CREATION DES MISSIONS
+
+missions.forEach((titre, index) => {
+
+    const numero = index + 1;
+
+    const ligne = document.createElement("div");
+    ligne.className = "mission";
+    ligne.id = "mission-" + numero;
+
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.id = "check-" + numero;
+
+    const informations = document.createElement("div");
+    informations.className = "mission-info";
+
+    const nom = document.createElement("strong");
+    nom.textContent = "Mission " + numero + " – " + titre;
+
+    const description = document.createElement("small");
+    description.id = "statut-" + numero;
+
+    informations.appendChild(nom);
+    informations.appendChild(description);
+
+    const lien = document.createElement("a");
+    lien.className = "lien-mission";
+    lien.href = "mission-" + String(numero).padStart(2, "0") + ".html";
+    lien.textContent = "Accéder";
+
+    const verrou = document.createElement("span");
+    verrou.className = "lien-verrouille";
+    verrou.textContent = "🔒 Verrouillée";
+    verrou.style.display = "none";
+
+    ligne.appendChild(checkbox);
+    ligne.appendChild(informations);
+    ligne.appendChild(lien);
+    ligne.appendChild(verrou);
+
+    liste.appendChild(ligne);
+
+});
+
+// MISE A JOUR DE LA PROGRESSION
+
+function actualiserProgression() {
+
+    const derniere = Number(choix.value);
+
+    const pourcent = Math.round((derniere / totalMissions) * 100);
+
+    pourcentage.textContent = pourcent + " %";
+    barre.style.width = pourcent + "%";
+
+    texteProgression.textContent =
+        derniere + " mission" + (derniere > 1 ? "s" : "") +
+        " réalisée" + (derniere > 1 ? "s" : "") +
+        " sur " + totalMissions;
+
+    for (let numero = 1; numero <= totalMissions; numero++) {
+
+        const ligne = document.getElementById("mission-" + numero);
+        const checkbox = document.getElementById("check-" + numero);
+        const statut = document.getElementById("statut-" + numero);
+        const lien = ligne.querySelector(".lien-mission");
+        const verrou = ligne.querySelector(".lien-verrouille");
+
+        // Missions déjà réalisées
+
+        if (numero <= derniere) {
+
+            ligne.className = "mission realisee";
+            checkbox.checked = true;
+            checkbox.disabled = false;
+            statut.textContent = "Mission déclarée réalisée";
+            lien.style.display = "inline-block";
+            verrou.style.display = "none";
+
+        }
+
+        // Mission suivante : accessible
+
+        else if (numero === derniere + 1) {
+
+            ligne.className = "mission accessible";
+            checkbox.checked = false;
+            checkbox.disabled = false;
+            statut.textContent = "Prochaine mission à réaliser";
+            lien.style.display = "inline-block";
+            verrou.style.display = "none";
+
+        }
+
+        // Missions suivantes : verrouillées
+
+        else {
+
+            ligne.className = "mission verrouillee";
+            checkbox.checked = false;
+            checkbox.disabled = true;
+            statut.textContent = "À réaliser après la mission précédente";
+            lien.style.display = "none";
+            verrou.style.display = "inline-block";
+
+        }
+
+    }
+
+}
+
+// SI L'ELEVE COCHE UNE MISSION
+
+document.addEventListener("change", function(event) {
+
+    if (!event.target.matches('input[type="checkbox"]')) {
+        return;
+    }
+
+    const numero = Number(event.target.id.replace("check-", ""));
+
+    if (event.target.checked) {
+
+        choix.value = numero;
+
+    } else {
+
+        choix.value = numero - 1;
+
+    }
+
+    actualiserProgression();
+
+});
+
+// SI L'ELEVE MODIFIE SA PROGRESSION
+
+choix.addEventListener("change", actualiserProgression);
+
+// INITIALISATION
+
+actualiserProgression();
+
+</script>
 
 </body>
 </html>
